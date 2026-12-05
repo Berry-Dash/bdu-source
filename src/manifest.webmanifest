@@ -1,7 +1,7 @@
 {
   "name": "Berry Dash Ultimate",
   "short_name": "Berry Dash Ultimate",
-  "id": "xyz.lncvrt.bonoise_bdu",
+  "id": "xyz.lncvrt.bonoise.bdu",
   "description": "Join CARLOS THE BIRD in this berryful adventure eating berries and taking a control!",
   "orientation": "landscape",
   "start_url": "./index.html",
@@ -9,76 +9,76 @@
   "background_color": "black",
   "categories": ["games", "entertainment"],
   "icons": [{
-        "src": "ios-icon-20.png.png",
+        "src": "d050657b5f4be451525b4686207bf85ce8f2db2c19584805c119fec48c2ba5aa-ios-icon-20.png",
         "sizes": "20x20"
       },{
-        "src": "ios-icon-29.png.png",
+        "src": "ff5ffe370933764260ee567760d766ba9ce61df9b0eb09ee4b661abb98d3d528-ios-icon-29.png",
         "sizes": "29x29"
       },{
-        "src": "android-icon-36.png.png",
+        "src": "fc87ae0db8b2f5212dad46dfaa9fc8020851c4560aa651d43214970d271eca9f-android-icon-36.png",
         "sizes": "36x36"
       },{
-        "src": "ios-icon-40.png.png",
+        "src": "f9289a784db3515984f146c98460aed50a84ff7b5b0089ba9eb5e61ac16be1a0-ios-icon-40.png",
         "sizes": "40x40"
       },{
-        "src": "android-icon-48.png.png",
+        "src": "805f80a0810681c46b118aa5241ff5b53f7b032ef0f635850a655696a1265091-android-icon-48.png",
         "sizes": "48x48"
       },{
-        "src": "ios-icon-50.png.png",
+        "src": "9df9c513386636c43f2f9a5dec246ea0e0073fc3eb0c670e25e2a49634737c27-ios-icon-50.png",
         "sizes": "50x50"
       },{
-        "src": "ios-icon-57.png.png",
+        "src": "5f0a411d7d1195653106a391ff983c25fb9cebf45544fe5d78f0ca8f66f01024-ios-icon-57.png",
         "sizes": "57x57"
       },{
-        "src": "ios-icon-58.png.png",
+        "src": "69b783df3db0aee660b138a4d2e29bbf9ec41ce5960c593e1f09c419487850b2-ios-icon-58.png",
         "sizes": "58x58"
       },{
-        "src": "ios-icon-60.png.png",
+        "src": "39429b2a2bba44725879a27c67cc793194d2018033b1304b4235294681c31b0f-ios-icon-60.png",
         "sizes": "60x60"
       },{
-        "src": "android-icon-72.png.png",
+        "src": "b1b7dc9e8842fd41d406cbc5ac850c336380646bc23b90ba17e15a0afa478e30-android-icon-72.png",
         "sizes": "72x72"
       },{
-        "src": "ios-icon-76.png.png",
+        "src": "84f6e9a4b3da44194d1014d505461e5560c91da686c0b645f418840cc7e08c04-ios-icon-76.png",
         "sizes": "76x76"
       },{
-        "src": "ios-icon-80.png.png",
+        "src": "9f5e9b395d7558fddcdc2f1c9d27a331a753e7db8054cb472d72c38d89745efe-ios-icon-80.png",
         "sizes": "80x80"
       },{
-        "src": "ios-icon-87.png.png",
+        "src": "2eaaf794411cf0cb7db2474114a56b42ccb95c414a0042054430553d3c917fe3-ios-icon-87.png",
         "sizes": "87x87"
       },{
-        "src": "android-icon-96.png.png",
+        "src": "d2df3cd7aa47d5029a3ef589424a8d1bb8fbadbf2730f6f1fa3c1b3c884551fb-android-icon-96.png",
         "sizes": "96x96"
       },{
-        "src": "ios-icon-100.png.png",
+        "src": "8f5b04dcc87fd0e7d8213203655501620885e2135e374219ef694e009b0e74fc-ios-icon-100.png",
         "sizes": "100x100"
       },{
-        "src": "ios-icon-114.png.png",
+        "src": "51c60787b31ea0a17db68ffd6e20e69fc26971c04c3ac5bf38af48a3c93fa4ca-ios-icon-114.png",
         "sizes": "114x114"
       },{
-        "src": "ios-icon-120.png.png",
+        "src": "81275d2b72b8528577e1155a5abf94307e959af0b5fd0d54a5f5ac975d32134a-ios-icon-120.png",
         "sizes": "120x120"
       },{
-        "src": "android-icon-144.png.png",
+        "src": "6b7865e3af2617daa8d579503bc178ed564a80e27115dca5b0afc20f6fed5d28-android-icon-144.png",
         "sizes": "144x144"
       },{
-        "src": "ios-icon-152.png.png",
+        "src": "39405cf70c1556c878af319264b2e43d18ba684a117560e900b1424be6aa5fbd-ios-icon-152.png",
         "sizes": "152x152"
       },{
-        "src": "ios-icon-167.png.png",
+        "src": "c3ab0cbd89c1a35f88bd412e93a502cb967ebfa7d94724a94999f97b696e5816-ios-icon-167.png",
         "sizes": "167x167"
       },{
-        "src": "ios-icon-180.png.png",
+        "src": "e3901a251b1d4c7a277ad5595ba6eb207fa724a8c969595d940ebf9cb9e2134a-ios-icon-180.png",
         "sizes": "180x180"
       },{
-        "src": "android-icon-192.png.png",
+        "src": "a00805bf6bb3ca11c583876cc11123a2b45e5fa0f55b6bdfccc33864d1785f6c-android-icon-192.png",
         "sizes": "192x192"
       },{
-        "src": "desktop-icon-512.png.png",
+        "src": "9c95acc14c5dcc536efa9a0cedd7891f3371edf363c5b55ae1fcffa5d49c8110-desktop-icon-512.png",
         "sizes": "512x512"
       },{
-        "src": "ios-icon-1024.png.png",
+        "src": "dcc9361397b51abf6f4fd5180b2376aaccf2422786901316fe8aef074de45ea9-ios-icon-1024.png",
         "sizes": "1024x1024"
       }]
 }

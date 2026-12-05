@@ -9,7 +9,7 @@ gdjs.evtsExt__Gamepads__C_any_button_released = {};
 gdjs.evtsExt__Gamepads__C_any_button_released.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__Gamepads__C_any_button_released.userFunc0x11c4f90 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__Gamepads__C_any_button_released.userFunc0x1ce3aa0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 
 const playerId = eventsFunctionContext.getArgument("PlayerId") - 1;
@@ -23,7 +23,6 @@ gdjs.evtsExt__Gamepads__C_any_button_released.eventsList0 = function(runtimeScen
 
 let isConditionTrue_0 = false;
 {
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -32,7 +31,7 @@ elseEventsChainSatisfied = true;
 {
 
 
-gdjs.evtsExt__Gamepads__C_any_button_released.userFunc0x11c4f90(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__Gamepads__C_any_button_released.userFunc0x1ce3aa0(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -68,7 +67,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }

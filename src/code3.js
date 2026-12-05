@@ -1,97 +1,88 @@
-gdjs.bossfight2Code = {};
-gdjs.bossfight2Code.localVariables = [];
-gdjs.bossfight2Code.idToCallbackMap = new Map();
-gdjs.bossfight2Code.GDFireButtonObjects1_1final = [];
+gdjs.bossfightCode = {};
+gdjs.bossfightCode.localVariables = [];
+gdjs.bossfightCode.idToCallbackMap = new Map();
+gdjs.bossfightCode.GDFireButtonObjects1_1final = [];
 
-gdjs.bossfight2Code.GDNewTiledSpriteObjects1= [];
-gdjs.bossfight2Code.GDNewTiledSpriteObjects2= [];
-gdjs.bossfight2Code.GDNewTiledSpriteObjects3= [];
-gdjs.bossfight2Code.GDNewTiledSprite2Objects1= [];
-gdjs.bossfight2Code.GDNewTiledSprite2Objects2= [];
-gdjs.bossfight2Code.GDNewTiledSprite2Objects3= [];
-gdjs.bossfight2Code.GDPlayerObjects1= [];
-gdjs.bossfight2Code.GDPlayerObjects2= [];
-gdjs.bossfight2Code.GDPlayerObjects3= [];
-gdjs.bossfight2Code.GDFlatDarkJoystickObjects1= [];
-gdjs.bossfight2Code.GDFlatDarkJoystickObjects2= [];
-gdjs.bossfight2Code.GDFlatDarkJoystickObjects3= [];
-gdjs.bossfight2Code.GDBerryObjects1= [];
-gdjs.bossfight2Code.GDBerryObjects2= [];
-gdjs.bossfight2Code.GDBerryObjects3= [];
-gdjs.bossfight2Code.GDBerryNormalSpawnObjects1= [];
-gdjs.bossfight2Code.GDBerryNormalSpawnObjects2= [];
-gdjs.bossfight2Code.GDBerryNormalSpawnObjects3= [];
-gdjs.bossfight2Code.GDbosshptetxObjects1= [];
-gdjs.bossfight2Code.GDbosshptetxObjects2= [];
-gdjs.bossfight2Code.GDbosshptetxObjects3= [];
-gdjs.bossfight2Code.GDNewTiledSprite4Objects1= [];
-gdjs.bossfight2Code.GDNewTiledSprite4Objects2= [];
-gdjs.bossfight2Code.GDNewTiledSprite4Objects3= [];
-gdjs.bossfight2Code.GDSpeedySpawnerObjects1= [];
-gdjs.bossfight2Code.GDSpeedySpawnerObjects2= [];
-gdjs.bossfight2Code.GDSpeedySpawnerObjects3= [];
-gdjs.bossfight2Code.GDSpeedyObjects1= [];
-gdjs.bossfight2Code.GDSpeedyObjects2= [];
-gdjs.bossfight2Code.GDSpeedyObjects3= [];
-gdjs.bossfight2Code.GDcpObjects1= [];
-gdjs.bossfight2Code.GDcpObjects2= [];
-gdjs.bossfight2Code.GDcpObjects3= [];
-gdjs.bossfight2Code.GDPhysiscsObjects1= [];
-gdjs.bossfight2Code.GDPhysiscsObjects2= [];
-gdjs.bossfight2Code.GDPhysiscsObjects3= [];
-gdjs.bossfight2Code.GDRNGBerryObjects1= [];
-gdjs.bossfight2Code.GDRNGBerryObjects2= [];
-gdjs.bossfight2Code.GDRNGBerryObjects3= [];
-gdjs.bossfight2Code.GDrngspawnObjects1= [];
-gdjs.bossfight2Code.GDrngspawnObjects2= [];
-gdjs.bossfight2Code.GDrngspawnObjects3= [];
-gdjs.bossfight2Code.GDExplotionObjects1= [];
-gdjs.bossfight2Code.GDExplotionObjects2= [];
-gdjs.bossfight2Code.GDExplotionObjects3= [];
-gdjs.bossfight2Code.GDKingCarlosObjects1= [];
-gdjs.bossfight2Code.GDKingCarlosObjects2= [];
-gdjs.bossfight2Code.GDKingCarlosObjects3= [];
-gdjs.bossfight2Code.GDPlayer2Objects1= [];
-gdjs.bossfight2Code.GDPlayer2Objects2= [];
-gdjs.bossfight2Code.GDPlayer2Objects3= [];
-gdjs.bossfight2Code.GDFireButtonObjects1= [];
-gdjs.bossfight2Code.GDFireButtonObjects2= [];
-gdjs.bossfight2Code.GDFireButtonObjects3= [];
-gdjs.bossfight2Code.GDcontrollerObjects1= [];
-gdjs.bossfight2Code.GDcontrollerObjects2= [];
-gdjs.bossfight2Code.GDcontrollerObjects3= [];
-gdjs.bossfight2Code.GDexplosionObjects1= [];
-gdjs.bossfight2Code.GDexplosionObjects2= [];
-gdjs.bossfight2Code.GDexplosionObjects3= [];
-gdjs.bossfight2Code.GDbosstextObjects1= [];
-gdjs.bossfight2Code.GDbosstextObjects2= [];
-gdjs.bossfight2Code.GDbosstextObjects3= [];
-gdjs.bossfight2Code.GDNewTextObjects1= [];
-gdjs.bossfight2Code.GDNewTextObjects2= [];
-gdjs.bossfight2Code.GDNewTextObjects3= [];
-gdjs.bossfight2Code.GDNewText3Objects1= [];
-gdjs.bossfight2Code.GDNewText3Objects2= [];
-gdjs.bossfight2Code.GDNewText3Objects3= [];
-gdjs.bossfight2Code.GDNewTiledSprite3Objects1= [];
-gdjs.bossfight2Code.GDNewTiledSprite3Objects2= [];
-gdjs.bossfight2Code.GDNewTiledSprite3Objects3= [];
-gdjs.bossfight2Code.GDThePainterObjects1= [];
-gdjs.bossfight2Code.GDThePainterObjects2= [];
-gdjs.bossfight2Code.GDThePainterObjects3= [];
-gdjs.bossfight2Code.GDNewTiledSprite5Objects1= [];
-gdjs.bossfight2Code.GDNewTiledSprite5Objects2= [];
-gdjs.bossfight2Code.GDNewTiledSprite5Objects3= [];
-gdjs.bossfight2Code.GDNewSpriteObjects1= [];
-gdjs.bossfight2Code.GDNewSpriteObjects2= [];
-gdjs.bossfight2Code.GDNewSpriteObjects3= [];
+gdjs.bossfightCode.GDNewTiledSpriteObjects1= [];
+gdjs.bossfightCode.GDNewTiledSpriteObjects2= [];
+gdjs.bossfightCode.GDNewTiledSpriteObjects3= [];
+gdjs.bossfightCode.GDNewTiledSprite2Objects1= [];
+gdjs.bossfightCode.GDNewTiledSprite2Objects2= [];
+gdjs.bossfightCode.GDNewTiledSprite2Objects3= [];
+gdjs.bossfightCode.GDPlayerObjects1= [];
+gdjs.bossfightCode.GDPlayerObjects2= [];
+gdjs.bossfightCode.GDPlayerObjects3= [];
+gdjs.bossfightCode.GDFlatDarkJoystickObjects1= [];
+gdjs.bossfightCode.GDFlatDarkJoystickObjects2= [];
+gdjs.bossfightCode.GDFlatDarkJoystickObjects3= [];
+gdjs.bossfightCode.GDBerryObjects1= [];
+gdjs.bossfightCode.GDBerryObjects2= [];
+gdjs.bossfightCode.GDBerryObjects3= [];
+gdjs.bossfightCode.GDBerryNormalSpawnObjects1= [];
+gdjs.bossfightCode.GDBerryNormalSpawnObjects2= [];
+gdjs.bossfightCode.GDBerryNormalSpawnObjects3= [];
+gdjs.bossfightCode.GDbosshptetxObjects1= [];
+gdjs.bossfightCode.GDbosshptetxObjects2= [];
+gdjs.bossfightCode.GDbosshptetxObjects3= [];
+gdjs.bossfightCode.GDNewTiledSprite4Objects1= [];
+gdjs.bossfightCode.GDNewTiledSprite4Objects2= [];
+gdjs.bossfightCode.GDNewTiledSprite4Objects3= [];
+gdjs.bossfightCode.GDSpeedySpawnerObjects1= [];
+gdjs.bossfightCode.GDSpeedySpawnerObjects2= [];
+gdjs.bossfightCode.GDSpeedySpawnerObjects3= [];
+gdjs.bossfightCode.GDSpeedyObjects1= [];
+gdjs.bossfightCode.GDSpeedyObjects2= [];
+gdjs.bossfightCode.GDSpeedyObjects3= [];
+gdjs.bossfightCode.GDcpObjects1= [];
+gdjs.bossfightCode.GDcpObjects2= [];
+gdjs.bossfightCode.GDcpObjects3= [];
+gdjs.bossfightCode.GDPhysiscsObjects1= [];
+gdjs.bossfightCode.GDPhysiscsObjects2= [];
+gdjs.bossfightCode.GDPhysiscsObjects3= [];
+gdjs.bossfightCode.GDRNGBerryObjects1= [];
+gdjs.bossfightCode.GDRNGBerryObjects2= [];
+gdjs.bossfightCode.GDRNGBerryObjects3= [];
+gdjs.bossfightCode.GDrngspawnObjects1= [];
+gdjs.bossfightCode.GDrngspawnObjects2= [];
+gdjs.bossfightCode.GDrngspawnObjects3= [];
+gdjs.bossfightCode.GDExplotionObjects1= [];
+gdjs.bossfightCode.GDExplotionObjects2= [];
+gdjs.bossfightCode.GDExplotionObjects3= [];
+gdjs.bossfightCode.GDKingCarlosObjects1= [];
+gdjs.bossfightCode.GDKingCarlosObjects2= [];
+gdjs.bossfightCode.GDKingCarlosObjects3= [];
+gdjs.bossfightCode.GDPlayer2Objects1= [];
+gdjs.bossfightCode.GDPlayer2Objects2= [];
+gdjs.bossfightCode.GDPlayer2Objects3= [];
+gdjs.bossfightCode.GDFireButtonObjects1= [];
+gdjs.bossfightCode.GDFireButtonObjects2= [];
+gdjs.bossfightCode.GDFireButtonObjects3= [];
+gdjs.bossfightCode.GDcontrollerObjects1= [];
+gdjs.bossfightCode.GDcontrollerObjects2= [];
+gdjs.bossfightCode.GDcontrollerObjects3= [];
+gdjs.bossfightCode.GDexplosionObjects1= [];
+gdjs.bossfightCode.GDexplosionObjects2= [];
+gdjs.bossfightCode.GDexplosionObjects3= [];
+gdjs.bossfightCode.GDbosstextObjects1= [];
+gdjs.bossfightCode.GDbosstextObjects2= [];
+gdjs.bossfightCode.GDbosstextObjects3= [];
+gdjs.bossfightCode.GDNewTextObjects1= [];
+gdjs.bossfightCode.GDNewTextObjects2= [];
+gdjs.bossfightCode.GDNewTextObjects3= [];
+gdjs.bossfightCode.GDNewText3Objects1= [];
+gdjs.bossfightCode.GDNewText3Objects2= [];
+gdjs.bossfightCode.GDNewText3Objects3= [];
+gdjs.bossfightCode.GDNewTiledSprite3Objects1= [];
+gdjs.bossfightCode.GDNewTiledSprite3Objects2= [];
+gdjs.bossfightCode.GDNewTiledSprite3Objects3= [];
 
 
-gdjs.bossfight2Code.asyncCallback24378532 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.bossfight2Code.localVariables);
-gdjs.bossfight2Code.localVariables.length = 0;
+gdjs.bossfightCode.asyncCallback26103052 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.bossfightCode.localVariables);
+gdjs.bossfightCode.localVariables.length = 0;
 }
-gdjs.bossfight2Code.idToCallbackMap.set(24378532, gdjs.bossfight2Code.asyncCallback24378532);
-gdjs.bossfight2Code.eventsList0 = function(runtimeScene) {
+gdjs.bossfightCode.idToCallbackMap.set(26103052, gdjs.bossfightCode.asyncCallback26103052);
+gdjs.bossfightCode.eventsList0 = function(runtimeScene) {
 
 {
 
@@ -99,15 +90,15 @@ gdjs.bossfight2Code.eventsList0 = function(runtimeScene) {
 {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
-asyncObjectsList.backupLocalVariablesContainers(gdjs.bossfight2Code.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(8), (runtimeScene) => (gdjs.bossfight2Code.asyncCallback24378532(runtimeScene, asyncObjectsList)), 24378532, asyncObjectsList);
+asyncObjectsList.backupLocalVariablesContainers(gdjs.bossfightCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(8), (runtimeScene) => (gdjs.bossfightCode.asyncCallback26103052(runtimeScene, asyncObjectsList)), 26103052, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.bossfight2Code.userFunc0x1dd0100 = function GDJSInlineCode(runtimeScene, objects) {
+};gdjs.bossfightCode.userFunc0x1418e80 = function GDJSInlineCode(runtimeScene, objects) {
 "use strict";
 // Obtenemos la escena actual
 const scene = runtimeScene;
@@ -148,69 +139,38 @@ if (scene.getVariables().get("berryTimer").getAsNumber() >= spawnInterval) {
 }
 
 };
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects1Objects = Hashtable.newFrom({"controller": gdjs.bossfight2Code.GDcontrollerObjects1});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDThePainterObjects1Objects = Hashtable.newFrom({"ThePainter": gdjs.bossfight2Code.GDThePainterObjects1});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDexplosionObjects1Objects = Hashtable.newFrom({"explosion": gdjs.bossfight2Code.GDexplosionObjects1});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects2Objects = Hashtable.newFrom({"controller": gdjs.bossfight2Code.GDcontrollerObjects2});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects2Objects = Hashtable.newFrom({"controller": gdjs.bossfight2Code.GDcontrollerObjects2});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects1Objects = Hashtable.newFrom({"controller": gdjs.bossfight2Code.GDcontrollerObjects1});
-gdjs.bossfight2Code.eventsList1 = function(runtimeScene) {
+gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDcontrollerObjects1Objects = Hashtable.newFrom({"controller": gdjs.bossfightCode.GDcontrollerObjects1});
+gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDKingCarlosObjects1Objects = Hashtable.newFrom({"KingCarlos": gdjs.bossfightCode.GDKingCarlosObjects1});
+gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDexplosionObjects1Objects = Hashtable.newFrom({"explosion": gdjs.bossfightCode.GDexplosionObjects1});
+gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDcontrollerObjects2Objects = Hashtable.newFrom({"controller": gdjs.bossfightCode.GDcontrollerObjects2});
+gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDcontrollerObjects2Objects = Hashtable.newFrom({"controller": gdjs.bossfightCode.GDcontrollerObjects2});
+gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDcontrollerObjects1Objects = Hashtable.newFrom({"controller": gdjs.bossfightCode.GDcontrollerObjects1});
+gdjs.bossfightCode.eventsList1 = function(runtimeScene) {
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects2);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects2);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDPlayerObjects2.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDPlayerObjects2[i].getBehavior("Flippable").isFlippedX() ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDPlayerObjects2[i].getBehavior("Flippable").isFlippedX() ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDPlayerObjects2[k] = gdjs.bossfight2Code.GDPlayerObjects2[i];
+        gdjs.bossfightCode.GDPlayerObjects2[k] = gdjs.bossfightCode.GDPlayerObjects2[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDPlayerObjects2.length = k;
+gdjs.bossfightCode.GDPlayerObjects2.length = k;
 if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDPlayerObjects2 */
-gdjs.bossfight2Code.GDcontrollerObjects2.length = 0;
+/* Reuse gdjs.bossfightCode.GDPlayerObjects2 */
+gdjs.bossfightCode.GDcontrollerObjects2.length = 0;
 
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects2.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects2[i].getBehavior("FireBullet").Fire((gdjs.bossfight2Code.GDPlayerObjects2[i].getPointX("")), (gdjs.bossfight2Code.GDPlayerObjects2[i].getPointY("")) + 59, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects2Objects, 0, 500, null);
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects2[i].getBehavior("FireBullet").Fire((gdjs.bossfightCode.GDPlayerObjects2[i].getPointX("")), (gdjs.bossfightCode.GDPlayerObjects2[i].getPointY("")) + 59, gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDcontrollerObjects2Objects, 0, 500, null);
 }
 }
 {gdjs.evtTools.sound.playSound(runtimeScene, "Woosh 3.aac", false, 100, 1);
 }
-elseEventsChainSatisfied = true;
-}
-
-}
-
-
-{
-
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects2);
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDPlayerObjects2.length;i<l;++i) {
-    if ( !(gdjs.bossfight2Code.GDPlayerObjects2[i].getBehavior("Flippable").isFlippedX()) ) {
-        isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDPlayerObjects2[k] = gdjs.bossfight2Code.GDPlayerObjects2[i];
-        ++k;
-    }
-}
-gdjs.bossfight2Code.GDPlayerObjects2.length = k;
-if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDPlayerObjects2 */
-gdjs.bossfight2Code.GDcontrollerObjects2.length = 0;
-
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects2.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects2[i].getBehavior("FireBullet").Fire((gdjs.bossfight2Code.GDPlayerObjects2[i].getPointX("")), (gdjs.bossfight2Code.GDPlayerObjects2[i].getPointY("")) + 59, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects2Objects, 0, -(500), null);
-}
-}
-{gdjs.evtTools.sound.playSound(runtimeScene, "Woosh 3.aac", false, 100, 1);
-}
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -218,42 +178,70 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects2);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDPlayerObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("Flippable").isFlippedX() ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( !(gdjs.bossfightCode.GDPlayerObjects2[i].getBehavior("Flippable").isFlippedX()) ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDPlayerObjects1[k] = gdjs.bossfight2Code.GDPlayerObjects1[i];
+        gdjs.bossfightCode.GDPlayerObjects2[k] = gdjs.bossfightCode.GDPlayerObjects2[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDPlayerObjects1.length = k;
+gdjs.bossfightCode.GDPlayerObjects2.length = k;
 if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDPlayerObjects1 */
-gdjs.bossfight2Code.GDcontrollerObjects1.length = 0;
+/* Reuse gdjs.bossfightCode.GDPlayerObjects2 */
+gdjs.bossfightCode.GDcontrollerObjects2.length = 0;
 
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("FireBullet").Fire((gdjs.bossfight2Code.GDPlayerObjects1[i].getPointX("")), (gdjs.bossfight2Code.GDPlayerObjects1[i].getPointY("")) + 59, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects1Objects, 0, 500, null);
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects2[i].getBehavior("FireBullet").Fire((gdjs.bossfightCode.GDPlayerObjects2[i].getPointX("")), (gdjs.bossfightCode.GDPlayerObjects2[i].getPointY("")) + 59, gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDcontrollerObjects2Objects, 0, -500, null);
 }
 }
 {gdjs.evtTools.sound.playSound(runtimeScene, "Woosh 3.aac", false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
 
 
-};gdjs.bossfight2Code.asyncCallback24395300 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.bossfight2Code.localVariables);
-{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "BSRank2", false);
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("Flippable").isFlippedX() ) {
+        isConditionTrue_0 = true;
+        gdjs.bossfightCode.GDPlayerObjects1[k] = gdjs.bossfightCode.GDPlayerObjects1[i];
+        ++k;
+    }
 }
-gdjs.bossfight2Code.localVariables.length = 0;
+gdjs.bossfightCode.GDPlayerObjects1.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.bossfightCode.GDPlayerObjects1 */
+gdjs.bossfightCode.GDcontrollerObjects1.length = 0;
+
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("FireBullet").Fire((gdjs.bossfightCode.GDPlayerObjects1[i].getPointX("")), (gdjs.bossfightCode.GDPlayerObjects1[i].getPointY("")) + 59, gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDcontrollerObjects1Objects, 0, 500, null);
 }
-gdjs.bossfight2Code.idToCallbackMap.set(24395300, gdjs.bossfight2Code.asyncCallback24395300);
-gdjs.bossfight2Code.eventsList2 = function(runtimeScene) {
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "Woosh 3.aac", false, 100, 1);
+}
+}
+
+}
+
+
+};gdjs.bossfightCode.asyncCallback26121116 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.bossfightCode.localVariables);
+{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "BSRank", false);
+}
+gdjs.bossfightCode.localVariables.length = 0;
+}
+gdjs.bossfightCode.idToCallbackMap.set(26121116, gdjs.bossfightCode.asyncCallback26121116);
+gdjs.bossfightCode.eventsList2 = function(runtimeScene) {
 
 {
 
@@ -261,48 +249,47 @@ gdjs.bossfight2Code.eventsList2 = function(runtimeScene) {
 {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
-asyncObjectsList.backupLocalVariablesContainers(gdjs.bossfight2Code.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2), (runtimeScene) => (gdjs.bossfight2Code.asyncCallback24395300(runtimeScene, asyncObjectsList)), 24395300, asyncObjectsList);
+asyncObjectsList.backupLocalVariablesContainers(gdjs.bossfightCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2), (runtimeScene) => (gdjs.bossfightCode.asyncCallback26121116(runtimeScene, asyncObjectsList)), 26121116, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewTextObjects1Objects = Hashtable.newFrom({"NewText": gdjs.bossfight2Code.GDNewTextObjects1});
-gdjs.bossfight2Code.eventsList3 = function(runtimeScene, asyncObjectsList) {
+};gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDNewTextObjects1Objects = Hashtable.newFrom({"NewText": gdjs.bossfightCode.GDNewTextObjects1});
+gdjs.bossfightCode.eventsList3 = function(runtimeScene, asyncObjectsList) {
 
 {
 
 
 let isConditionTrue_0 = false;
 {
-/* Reuse gdjs.bossfight2Code.GDNewTextObjects2 */
-{for(var i = 0, len = gdjs.bossfight2Code.GDNewTextObjects2.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDNewTextObjects2[i].getBehavior("Opacity").setOpacity(gdjs.bossfight2Code.GDNewTextObjects2[i].getBehavior("Opacity").getOpacity() - (10));
+/* Reuse gdjs.bossfightCode.GDNewTextObjects2 */
+{for(var i = 0, len = gdjs.bossfightCode.GDNewTextObjects2.length ;i < len;++i) {
+    gdjs.bossfightCode.GDNewTextObjects2[i].getBehavior("Opacity").setOpacity(gdjs.bossfightCode.GDNewTextObjects2[i].getBehavior("Opacity").getOpacity() - (10));
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
 
 
-};gdjs.bossfight2Code.asyncCallback24398388 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.bossfight2Code.localVariables);
-gdjs.copyArray(asyncObjectsList.getObjects("NewText"), gdjs.bossfight2Code.GDNewTextObjects2);
+};gdjs.bossfightCode.asyncCallback26123612 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.bossfightCode.localVariables);
+gdjs.copyArray(asyncObjectsList.getObjects("NewText"), gdjs.bossfightCode.GDNewTextObjects2);
 
-{for(var i = 0, len = gdjs.bossfight2Code.GDNewTextObjects2.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDNewTextObjects2[i].deleteFromScene(runtimeScene);
+{for(var i = 0, len = gdjs.bossfightCode.GDNewTextObjects2.length ;i < len;++i) {
+    gdjs.bossfightCode.GDNewTextObjects2[i].deleteFromScene(runtimeScene);
 }
 }
 
 { //Subevents
-gdjs.bossfight2Code.eventsList3(runtimeScene, asyncObjectsList);} //End of subevents
-gdjs.bossfight2Code.localVariables.length = 0;
+gdjs.bossfightCode.eventsList3(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.bossfightCode.localVariables.length = 0;
 }
-gdjs.bossfight2Code.idToCallbackMap.set(24398388, gdjs.bossfight2Code.asyncCallback24398388);
-gdjs.bossfight2Code.eventsList4 = function(runtimeScene) {
+gdjs.bossfightCode.idToCallbackMap.set(26123612, gdjs.bossfightCode.asyncCallback26123612);
+gdjs.bossfightCode.eventsList4 = function(runtimeScene) {
 
 {
 
@@ -310,46 +297,45 @@ gdjs.bossfight2Code.eventsList4 = function(runtimeScene) {
 {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
-asyncObjectsList.backupLocalVariablesContainers(gdjs.bossfight2Code.localVariables);
-for (const obj of gdjs.bossfight2Code.GDNewTextObjects1) asyncObjectsList.addObject("NewText", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.bossfight2Code.asyncCallback24398388(runtimeScene, asyncObjectsList)), 24398388, asyncObjectsList);
+asyncObjectsList.backupLocalVariablesContainers(gdjs.bossfightCode.localVariables);
+for (const obj of gdjs.bossfightCode.GDNewTextObjects1) asyncObjectsList.addObject("NewText", obj);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.bossfightCode.asyncCallback26123612(runtimeScene, asyncObjectsList)), 26123612, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDThePainterObjects1Objects = Hashtable.newFrom({"ThePainter": gdjs.bossfight2Code.GDThePainterObjects1});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.bossfight2Code.GDPlayerObjects1});
-gdjs.bossfight2Code.eventsList5 = function(runtimeScene, asyncObjectsList) {
+};gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDKingCarlosObjects1Objects = Hashtable.newFrom({"KingCarlos": gdjs.bossfightCode.GDKingCarlosObjects1});
+gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.bossfightCode.GDPlayerObjects1});
+gdjs.bossfightCode.eventsList5 = function(runtimeScene, asyncObjectsList) {
 
 {
 
 
 let isConditionTrue_0 = false;
 {
-gdjs.copyArray(runtimeScene.getObjects("NewText"), gdjs.bossfight2Code.GDNewTextObjects2);
-{for(var i = 0, len = gdjs.bossfight2Code.GDNewTextObjects2.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDNewTextObjects2[i].getBehavior("Opacity").setOpacity(gdjs.bossfight2Code.GDNewTextObjects2[i].getBehavior("Opacity").getOpacity() - (10));
+gdjs.copyArray(runtimeScene.getObjects("NewText"), gdjs.bossfightCode.GDNewTextObjects2);
+{for(var i = 0, len = gdjs.bossfightCode.GDNewTextObjects2.length ;i < len;++i) {
+    gdjs.bossfightCode.GDNewTextObjects2[i].getBehavior("Opacity").setOpacity(gdjs.bossfightCode.GDNewTextObjects2[i].getBehavior("Opacity").getOpacity() - (10));
 }
 }
-elseEventsChainSatisfied = true;
-}
-
 }
 
+}
 
-};gdjs.bossfight2Code.asyncCallback24401556 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.bossfight2Code.localVariables);
-{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "bossfight2", false);
+
+};gdjs.bossfightCode.asyncCallback26127100 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.bossfightCode.localVariables);
+{gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "bossfight", false);
 }
 
 { //Subevents
-gdjs.bossfight2Code.eventsList5(runtimeScene, asyncObjectsList);} //End of subevents
-gdjs.bossfight2Code.localVariables.length = 0;
+gdjs.bossfightCode.eventsList5(runtimeScene, asyncObjectsList);} //End of subevents
+gdjs.bossfightCode.localVariables.length = 0;
 }
-gdjs.bossfight2Code.idToCallbackMap.set(24401556, gdjs.bossfight2Code.asyncCallback24401556);
-gdjs.bossfight2Code.eventsList6 = function(runtimeScene) {
+gdjs.bossfightCode.idToCallbackMap.set(26127100, gdjs.bossfightCode.asyncCallback26127100);
+gdjs.bossfightCode.eventsList6 = function(runtimeScene) {
 
 {
 
@@ -357,43 +343,42 @@ gdjs.bossfight2Code.eventsList6 = function(runtimeScene) {
 {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
-asyncObjectsList.backupLocalVariablesContainers(gdjs.bossfight2Code.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.bossfight2Code.asyncCallback24401556(runtimeScene, asyncObjectsList)), 24401556, asyncObjectsList);
+asyncObjectsList.backupLocalVariablesContainers(gdjs.bossfightCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.bossfightCode.asyncCallback26127100(runtimeScene, asyncObjectsList)), 26127100, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects2Objects = Hashtable.newFrom({"controller": gdjs.bossfight2Code.GDcontrollerObjects2});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects2Objects = Hashtable.newFrom({"controller": gdjs.bossfight2Code.GDcontrollerObjects2});
-gdjs.bossfight2Code.eventsList7 = function(runtimeScene) {
+};gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDcontrollerObjects2Objects = Hashtable.newFrom({"controller": gdjs.bossfightCode.GDcontrollerObjects2});
+gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDcontrollerObjects2Objects = Hashtable.newFrom({"controller": gdjs.bossfightCode.GDcontrollerObjects2});
+gdjs.bossfightCode.eventsList7 = function(runtimeScene) {
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects2);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects2);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDPlayerObjects2.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDPlayerObjects2[i].getBehavior("Flippable").isFlippedX() ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDPlayerObjects2[i].getBehavior("Flippable").isFlippedX() ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDPlayerObjects2[k] = gdjs.bossfight2Code.GDPlayerObjects2[i];
+        gdjs.bossfightCode.GDPlayerObjects2[k] = gdjs.bossfightCode.GDPlayerObjects2[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDPlayerObjects2.length = k;
+gdjs.bossfightCode.GDPlayerObjects2.length = k;
 if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDPlayerObjects2 */
-gdjs.bossfight2Code.GDcontrollerObjects2.length = 0;
+/* Reuse gdjs.bossfightCode.GDPlayerObjects2 */
+gdjs.bossfightCode.GDcontrollerObjects2.length = 0;
 
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects2.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects2[i].getBehavior("FireBullet").Fire((gdjs.bossfight2Code.GDPlayerObjects2[i].getPointX("")), (gdjs.bossfight2Code.GDPlayerObjects2[i].getPointY("")) + 59, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects2Objects, 0, 500, null);
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects2[i].getBehavior("FireBullet").Fire((gdjs.bossfightCode.GDPlayerObjects2[i].getPointX("")), (gdjs.bossfightCode.GDPlayerObjects2[i].getPointY("")) + 59, gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDcontrollerObjects2Objects, 0, 500, null);
 }
 }
 {gdjs.evtTools.sound.playSound(runtimeScene, "Woosh 3.aac", false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -401,29 +386,28 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects2);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects2);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDPlayerObjects2.length;i<l;++i) {
-    if ( !(gdjs.bossfight2Code.GDPlayerObjects2[i].getBehavior("Flippable").isFlippedX()) ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDPlayerObjects2.length;i<l;++i) {
+    if ( !(gdjs.bossfightCode.GDPlayerObjects2[i].getBehavior("Flippable").isFlippedX()) ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDPlayerObjects2[k] = gdjs.bossfight2Code.GDPlayerObjects2[i];
+        gdjs.bossfightCode.GDPlayerObjects2[k] = gdjs.bossfightCode.GDPlayerObjects2[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDPlayerObjects2.length = k;
+gdjs.bossfightCode.GDPlayerObjects2.length = k;
 if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDPlayerObjects2 */
-gdjs.bossfight2Code.GDcontrollerObjects2.length = 0;
+/* Reuse gdjs.bossfightCode.GDPlayerObjects2 */
+gdjs.bossfightCode.GDcontrollerObjects2.length = 0;
 
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects2.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects2[i].getBehavior("FireBullet").Fire((gdjs.bossfight2Code.GDPlayerObjects2[i].getPointX("")), (gdjs.bossfight2Code.GDPlayerObjects2[i].getPointY("")) + 59, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects2Objects, 0, -(500), null);
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects2[i].getBehavior("FireBullet").Fire((gdjs.bossfightCode.GDPlayerObjects2[i].getPointX("")), (gdjs.bossfightCode.GDPlayerObjects2[i].getPointY("")) + 59, gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDcontrollerObjects2Objects, 0, -500, null);
 }
 }
 {gdjs.evtTools.sound.playSound(runtimeScene, "Woosh 3.aac", false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -434,86 +418,33 @@ elseEventsChainSatisfied = true;
 
 let isConditionTrue_0 = false;
 {
-elseEventsChainSatisfied = true;
 }
 
 }
 
 
-};gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.bossfight2Code.GDPlayerObjects1});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewTiledSprite5Objects1Objects = Hashtable.newFrom({"NewTiledSprite5": gdjs.bossfight2Code.GDNewTiledSprite5Objects1});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.bossfight2Code.GDPlayerObjects1});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewTiledSprite5Objects1Objects = Hashtable.newFrom({"NewTiledSprite5": gdjs.bossfight2Code.GDNewTiledSprite5Objects1});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewSpriteObjects1Objects = Hashtable.newFrom({"NewSprite": gdjs.bossfight2Code.GDNewSpriteObjects1});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.bossfight2Code.GDPlayerObjects1});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewSpriteObjects1Objects = Hashtable.newFrom({"NewSprite": gdjs.bossfight2Code.GDNewSpriteObjects1});
-gdjs.bossfight2Code.eventsList8 = function(runtimeScene) {
+};gdjs.bossfightCode.eventsList8 = function(runtimeScene) {
 
 {
 
-
-let isConditionTrue_0 = false;
-{
-/* Reuse gdjs.bossfight2Code.GDThePainterObjects1 */
-gdjs.bossfight2Code.GDNewSpriteObjects1.length = 0;
-
-{for(var i = 0, len = gdjs.bossfight2Code.GDThePainterObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDThePainterObjects1[i].getBehavior("FireBullet").Fire((gdjs.bossfight2Code.GDThePainterObjects1[i].getPointX("")), (gdjs.bossfight2Code.GDThePainterObjects1[i].getPointY("")) + 51, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewSpriteObjects1Objects, 0, 500, null);
-}
-}
-elseEventsChainSatisfied = true;
-}
-
-}
-
-
-};gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewSpriteObjects1Objects = Hashtable.newFrom({"NewSprite": gdjs.bossfight2Code.GDNewSpriteObjects1});
-gdjs.bossfight2Code.eventsList9 = function(runtimeScene) {
-
-{
-
-
-let isConditionTrue_0 = false;
-{
-/* Reuse gdjs.bossfight2Code.GDThePainterObjects1 */
-gdjs.bossfight2Code.GDNewSpriteObjects1.length = 0;
-
-{for(var i = 0, len = gdjs.bossfight2Code.GDThePainterObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDThePainterObjects1[i].getBehavior("FireBullet").Fire((gdjs.bossfight2Code.GDThePainterObjects1[i].getPointX("")), (gdjs.bossfight2Code.GDThePainterObjects1[i].getPointY("")) + 51, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewSpriteObjects1Objects, 0, -(500), null);
-}
-}
-elseEventsChainSatisfied = true;
-}
-
-}
-
-
-};gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects1Objects = Hashtable.newFrom({"controller": gdjs.bossfight2Code.GDcontrollerObjects1});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewSpriteObjects1Objects = Hashtable.newFrom({"NewSprite": gdjs.bossfight2Code.GDNewSpriteObjects1});
-gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDexplosionObjects1Objects = Hashtable.newFrom({"explosion": gdjs.bossfight2Code.GDexplosionObjects1});
-gdjs.bossfight2Code.eventsList10 = function(runtimeScene) {
-
-{
-
-gdjs.copyArray(runtimeScene.getObjects("FlatDarkJoystick"), gdjs.bossfight2Code.GDFlatDarkJoystickObjects1);
+gdjs.copyArray(runtimeScene.getObjects("FlatDarkJoystick"), gdjs.bossfightCode.GDFlatDarkJoystickObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDFlatDarkJoystickObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[i].IsDirectionPushed4Way("Left", null) ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDFlatDarkJoystickObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDFlatDarkJoystickObjects1[i].IsDirectionPushed4Way("Left", null) ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[k] = gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[i];
+        gdjs.bossfightCode.GDFlatDarkJoystickObjects1[k] = gdjs.bossfightCode.GDFlatDarkJoystickObjects1[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDFlatDarkJoystickObjects1.length = k;
+gdjs.bossfightCode.GDFlatDarkJoystickObjects1.length = k;
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateControl("Left");
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateControl("Left");
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -521,25 +452,24 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("FlatDarkJoystick"), gdjs.bossfight2Code.GDFlatDarkJoystickObjects1);
+gdjs.copyArray(runtimeScene.getObjects("FlatDarkJoystick"), gdjs.bossfightCode.GDFlatDarkJoystickObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDFlatDarkJoystickObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[i].IsDirectionPushed4Way("Right", null) ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDFlatDarkJoystickObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDFlatDarkJoystickObjects1[i].IsDirectionPushed4Way("Right", null) ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[k] = gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[i];
+        gdjs.bossfightCode.GDFlatDarkJoystickObjects1[k] = gdjs.bossfightCode.GDFlatDarkJoystickObjects1[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDFlatDarkJoystickObjects1.length = k;
+gdjs.bossfightCode.GDFlatDarkJoystickObjects1.length = k;
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateControl("Right");
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateControl("Right");
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -550,12 +480,11 @@ elseEventsChainSatisfied = true;
 
 let isConditionTrue_0 = false;
 {
-gdjs.copyArray(runtimeScene.getObjects("bosshptetx"), gdjs.bossfight2Code.GDbosshptetxObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDbosshptetxObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDbosshptetxObjects1[i].getBehavior("Text").setText("Score: " + runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
+gdjs.copyArray(runtimeScene.getObjects("bosshptetx"), gdjs.bossfightCode.GDbosshptetxObjects1);
+{for(var i = 0, len = gdjs.bossfightCode.GDbosshptetxObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDbosshptetxObjects1[i].getBehavior("Text").setText("Score: " + runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -568,12 +497,11 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
-{gdjs.evtTools.sound.playMusicOnChannel(runtimeScene, "Painting in the Wrong Canvas.mp3", 1, true, 100, 1);
+{gdjs.evtTools.sound.playMusicOnChannel(runtimeScene, "Duel Demake.mp3", 1, true, 100, 1);
 }
 
 { //Subevents
-gdjs.bossfight2Code.eventsList0(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
+gdjs.bossfightCode.eventsList0(runtimeScene);} //End of subevents
 }
 
 }
@@ -581,25 +509,24 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDPlayerObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("PlatformerObject").isUsingControl("Left") ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").isUsingControl("Left") ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDPlayerObjects1[k] = gdjs.bossfight2Code.GDPlayerObjects1[i];
+        gdjs.bossfightCode.GDPlayerObjects1[k] = gdjs.bossfightCode.GDPlayerObjects1[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDPlayerObjects1.length = k;
+gdjs.bossfightCode.GDPlayerObjects1.length = k;
 if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDPlayerObjects1 */
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("Flippable").flipX(false);
+/* Reuse gdjs.bossfightCode.GDPlayerObjects1 */
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("Flippable").flipX(false);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -607,25 +534,24 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDPlayerObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("PlatformerObject").isUsingControl("Right") ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").isUsingControl("Right") ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDPlayerObjects1[k] = gdjs.bossfight2Code.GDPlayerObjects1[i];
+        gdjs.bossfightCode.GDPlayerObjects1[k] = gdjs.bossfightCode.GDPlayerObjects1[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDPlayerObjects1.length = k;
+gdjs.bossfightCode.GDPlayerObjects1.length = k;
 if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDPlayerObjects1 */
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("Flippable").flipX(true);
+/* Reuse gdjs.bossfightCode.GDPlayerObjects1 */
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("Flippable").flipX(true);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -633,25 +559,24 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("FlatDarkJoystick"), gdjs.bossfight2Code.GDFlatDarkJoystickObjects1);
+gdjs.copyArray(runtimeScene.getObjects("FlatDarkJoystick"), gdjs.bossfightCode.GDFlatDarkJoystickObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDFlatDarkJoystickObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[i].IsDirectionPushed4Way("Up", null) ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDFlatDarkJoystickObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDFlatDarkJoystickObjects1[i].IsDirectionPushed4Way("Up", null) ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[k] = gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[i];
+        gdjs.bossfightCode.GDFlatDarkJoystickObjects1[k] = gdjs.bossfightCode.GDFlatDarkJoystickObjects1[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDFlatDarkJoystickObjects1.length = k;
+gdjs.bossfightCode.GDFlatDarkJoystickObjects1.length = k;
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateUpKey();
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateUpKey();
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -662,7 +587,6 @@ elseEventsChainSatisfied = true;
 
 let isConditionTrue_0 = false;
 {
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -670,35 +594,34 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("BerryNormalSpawn"), gdjs.bossfight2Code.GDBerryNormalSpawnObjects1);
+gdjs.copyArray(runtimeScene.getObjects("BerryNormalSpawn"), gdjs.bossfightCode.GDBerryNormalSpawnObjects1);
 
-const objects = gdjs.bossfight2Code.GDBerryNormalSpawnObjects1;
-gdjs.bossfight2Code.userFunc0x1dd0100(runtimeScene, objects);
+const objects = gdjs.bossfightCode.GDBerryNormalSpawnObjects1;
+gdjs.bossfightCode.userFunc0x1418e80(runtimeScene, objects);
 
 }
 
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("FlatDarkJoystick"), gdjs.bossfight2Code.GDFlatDarkJoystickObjects1);
+gdjs.copyArray(runtimeScene.getObjects("FlatDarkJoystick"), gdjs.bossfightCode.GDFlatDarkJoystickObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDFlatDarkJoystickObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[i].IsDirectionPushed4Way("Up", null) ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDFlatDarkJoystickObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDFlatDarkJoystickObjects1[i].IsDirectionPushed4Way("Up", null) ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[k] = gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[i];
+        gdjs.bossfightCode.GDFlatDarkJoystickObjects1[k] = gdjs.bossfightCode.GDFlatDarkJoystickObjects1[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDFlatDarkJoystickObjects1.length = k;
+gdjs.bossfightCode.GDFlatDarkJoystickObjects1.length = k;
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateJumpKey();
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateJumpKey();
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -709,17 +632,16 @@ elseEventsChainSatisfied = true;
 
 let isConditionTrue_0 = false;
 {
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
-gdjs.copyArray(runtimeScene.getObjects("ThePainter"), gdjs.bossfight2Code.GDThePainterObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDThePainterObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDThePainterObjects1[i].getBehavior("Pathfinding").moveTo(runtimeScene, (( gdjs.bossfight2Code.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.bossfight2Code.GDPlayerObjects1[0].getPointX("")), (( gdjs.bossfight2Code.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.bossfight2Code.GDPlayerObjects1[0].getPointY("")));
+gdjs.copyArray(runtimeScene.getObjects("KingCarlos"), gdjs.bossfightCode.GDKingCarlosObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
+{for(var i = 0, len = gdjs.bossfightCode.GDKingCarlosObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDKingCarlosObjects1[i].getBehavior("Pathfinding").moveTo(runtimeScene, (( gdjs.bossfightCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.bossfightCode.GDPlayerObjects1[0].getPointX("")), (( gdjs.bossfightCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.bossfightCode.GDPlayerObjects1[0].getPointY("")));
 }
 }
-{for(var i = 0, len = gdjs.bossfight2Code.GDThePainterObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDThePainterObjects1[i].getBehavior("Pathfinding").setSpeed(150);
+{for(var i = 0, len = gdjs.bossfightCode.GDKingCarlosObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDKingCarlosObjects1[i].getBehavior("Pathfinding").setSpeed(150);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -727,39 +649,38 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("ThePainter"), gdjs.bossfight2Code.GDThePainterObjects1);
-gdjs.copyArray(runtimeScene.getObjects("controller"), gdjs.bossfight2Code.GDcontrollerObjects1);
+gdjs.copyArray(runtimeScene.getObjects("KingCarlos"), gdjs.bossfightCode.GDKingCarlosObjects1);
+gdjs.copyArray(runtimeScene.getObjects("controller"), gdjs.bossfightCode.GDcontrollerObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects1Objects, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDThePainterObjects1Objects, false, runtimeScene, false);
+isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDcontrollerObjects1Objects, gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDKingCarlosObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24386052);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(26110980);
 }
 }
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Berry"), gdjs.bossfight2Code.GDBerryObjects1);
-/* Reuse gdjs.bossfight2Code.GDThePainterObjects1 */
-gdjs.bossfight2Code.GDexplosionObjects1.length = 0;
+gdjs.copyArray(runtimeScene.getObjects("Berry"), gdjs.bossfightCode.GDBerryObjects1);
+/* Reuse gdjs.bossfightCode.GDKingCarlosObjects1 */
+gdjs.bossfightCode.GDexplosionObjects1.length = 0;
 
-{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDexplosionObjects1Objects, (( gdjs.bossfight2Code.GDThePainterObjects1.length === 0 ) ? 0 :gdjs.bossfight2Code.GDThePainterObjects1[0].getPointX("")), (( gdjs.bossfight2Code.GDThePainterObjects1.length === 0 ) ? 0 :gdjs.bossfight2Code.GDThePainterObjects1[0].getPointY("")) - 10, "");
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDexplosionObjects1Objects, (( gdjs.bossfightCode.GDKingCarlosObjects1.length === 0 ) ? 0 :gdjs.bossfightCode.GDKingCarlosObjects1[0].getPointX("")), (( gdjs.bossfightCode.GDKingCarlosObjects1.length === 0 ) ? 0 :gdjs.bossfightCode.GDKingCarlosObjects1[0].getPointY("")) - 10, "");
 }
-{for(var i = 0, len = gdjs.bossfight2Code.GDBerryObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDBerryObjects1[i].deleteFromScene(runtimeScene);
-}
-}
-{for(var i = 0, len = gdjs.bossfight2Code.GDThePainterObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDThePainterObjects1[i].getBehavior("Health").Hit(5, true, true, null);
+{for(var i = 0, len = gdjs.bossfightCode.GDBerryObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDBerryObjects1[i].deleteFromScene(runtimeScene);
 }
 }
-{for(var i = 0, len = gdjs.bossfight2Code.GDexplosionObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDexplosionObjects1[i].getBehavior("Scale").setScale(2);
+{for(var i = 0, len = gdjs.bossfightCode.GDKingCarlosObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDKingCarlosObjects1[i].getBehavior("Health").Hit(5, true, true, null);
+}
+}
+{for(var i = 0, len = gdjs.bossfightCode.GDexplosionObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDexplosionObjects1[i].getBehavior("Scale").setScale(2);
 }
 }
 {gdjs.evtTools.sound.playSound(runtimeScene, "ssvid.app--deltarune-explosion-greenscreen.mp3", false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -767,25 +688,24 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("explosion"), gdjs.bossfight2Code.GDexplosionObjects1);
+gdjs.copyArray(runtimeScene.getObjects("explosion"), gdjs.bossfightCode.GDexplosionObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDexplosionObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDexplosionObjects1[i].getBehavior("Animation").hasAnimationEnded() ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDexplosionObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDexplosionObjects1[i].getBehavior("Animation").hasAnimationEnded() ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDexplosionObjects1[k] = gdjs.bossfight2Code.GDexplosionObjects1[i];
+        gdjs.bossfightCode.GDexplosionObjects1[k] = gdjs.bossfightCode.GDexplosionObjects1[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDexplosionObjects1.length = k;
+gdjs.bossfightCode.GDexplosionObjects1.length = k;
 if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDexplosionObjects1 */
-{for(var i = 0, len = gdjs.bossfight2Code.GDexplosionObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDexplosionObjects1[i].deleteFromScene(runtimeScene);
+/* Reuse gdjs.bossfightCode.GDexplosionObjects1 */
+{for(var i = 0, len = gdjs.bossfightCode.GDexplosionObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDexplosionObjects1[i].deleteFromScene(runtimeScene);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -793,25 +713,24 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("KingCarlos"), gdjs.bossfight2Code.GDKingCarlosObjects1);
+gdjs.copyArray(runtimeScene.getObjects("KingCarlos"), gdjs.bossfightCode.GDKingCarlosObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDKingCarlosObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDKingCarlosObjects1[i].getBehavior("Physics2").getLinearVelocityX() == gdjs.evtTools.common.pi() ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDKingCarlosObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDKingCarlosObjects1[i].getBehavior("Physics2").getLinearVelocityX() == gdjs.evtTools.common.pi() ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDKingCarlosObjects1[k] = gdjs.bossfight2Code.GDKingCarlosObjects1[i];
+        gdjs.bossfightCode.GDKingCarlosObjects1[k] = gdjs.bossfightCode.GDKingCarlosObjects1[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDKingCarlosObjects1.length = k;
+gdjs.bossfightCode.GDKingCarlosObjects1.length = k;
 if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDKingCarlosObjects1 */
-{for(var i = 0, len = gdjs.bossfight2Code.GDKingCarlosObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDKingCarlosObjects1[i].getBehavior("Flippable").flipX(true);
+/* Reuse gdjs.bossfightCode.GDKingCarlosObjects1 */
+{for(var i = 0, len = gdjs.bossfightCode.GDKingCarlosObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDKingCarlosObjects1[i].getBehavior("Flippable").flipX(true);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -819,25 +738,24 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("KingCarlos"), gdjs.bossfight2Code.GDKingCarlosObjects1);
+gdjs.copyArray(runtimeScene.getObjects("KingCarlos"), gdjs.bossfightCode.GDKingCarlosObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDKingCarlosObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDKingCarlosObjects1[i].getBehavior("Physics2").getLinearVelocityX() == -(200) ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDKingCarlosObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDKingCarlosObjects1[i].getBehavior("Physics2").getLinearVelocityX() == -200 ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDKingCarlosObjects1[k] = gdjs.bossfight2Code.GDKingCarlosObjects1[i];
+        gdjs.bossfightCode.GDKingCarlosObjects1[k] = gdjs.bossfightCode.GDKingCarlosObjects1[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDKingCarlosObjects1.length = k;
+gdjs.bossfightCode.GDKingCarlosObjects1.length = k;
 if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDKingCarlosObjects1 */
-{for(var i = 0, len = gdjs.bossfight2Code.GDKingCarlosObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDKingCarlosObjects1[i].getBehavior("Flippable").flipX(false);
+/* Reuse gdjs.bossfightCode.GDKingCarlosObjects1 */
+{for(var i = 0, len = gdjs.bossfightCode.GDKingCarlosObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDKingCarlosObjects1[i].getBehavior("Flippable").flipX(false);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -845,12 +763,12 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.bossfight2Code.GDFireButtonObjects1.length = 0;
+gdjs.bossfightCode.GDFireButtonObjects1.length = 0;
 
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{gdjs.bossfight2Code.GDFireButtonObjects1_1final.length = 0;
+{gdjs.bossfightCode.GDFireButtonObjects1_1final.length = 0;
 let isConditionTrue_1 = false;
 isConditionTrue_0 = false;
 {
@@ -860,43 +778,36 @@ if(isConditionTrue_1) {
 }
 }
 {
-gdjs.copyArray(runtimeScene.getObjects("FireButton"), gdjs.bossfight2Code.GDFireButtonObjects2);
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDFireButtonObjects2.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDFireButtonObjects2[i].getBehavior("MultitouchButton").IsPressed(null) ) {
+gdjs.copyArray(runtimeScene.getObjects("FireButton"), gdjs.bossfightCode.GDFireButtonObjects2);
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDFireButtonObjects2.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDFireButtonObjects2[i].getBehavior("MultitouchButton").IsPressed(null) ) {
         isConditionTrue_1 = true;
-        gdjs.bossfight2Code.GDFireButtonObjects2[k] = gdjs.bossfight2Code.GDFireButtonObjects2[i];
+        gdjs.bossfightCode.GDFireButtonObjects2[k] = gdjs.bossfightCode.GDFireButtonObjects2[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDFireButtonObjects2.length = k;
+gdjs.bossfightCode.GDFireButtonObjects2.length = k;
 if(isConditionTrue_1) {
     isConditionTrue_0 = true;
-    for (let j = 0, jLen = gdjs.bossfight2Code.GDFireButtonObjects2.length; j < jLen ; ++j) {
-        if ( gdjs.bossfight2Code.GDFireButtonObjects1_1final.indexOf(gdjs.bossfight2Code.GDFireButtonObjects2[j]) === -1 )
-            gdjs.bossfight2Code.GDFireButtonObjects1_1final.push(gdjs.bossfight2Code.GDFireButtonObjects2[j]);
+    for (let j = 0, jLen = gdjs.bossfightCode.GDFireButtonObjects2.length; j < jLen ; ++j) {
+        if ( gdjs.bossfightCode.GDFireButtonObjects1_1final.indexOf(gdjs.bossfightCode.GDFireButtonObjects2[j]) === -1 )
+            gdjs.bossfightCode.GDFireButtonObjects1_1final.push(gdjs.bossfightCode.GDFireButtonObjects2[j]);
     }
 }
 }
 {
-isConditionTrue_1 = gdjs.evtsExt__SpriteMultitouchJoystick__IsButtonJustPressed.func(runtimeScene, 1, "b", null);
-if(isConditionTrue_1) {
-    isConditionTrue_0 = true;
-}
-}
-{
-gdjs.copyArray(gdjs.bossfight2Code.GDFireButtonObjects1_1final, gdjs.bossfight2Code.GDFireButtonObjects1);
+gdjs.copyArray(gdjs.bossfightCode.GDFireButtonObjects1_1final, gdjs.bossfightCode.GDFireButtonObjects1);
 }
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24390220);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(26114916);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.bossfight2Code.eventsList1(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
+gdjs.bossfightCode.eventsList1(runtimeScene);} //End of subevents
 }
 
 }
@@ -907,12 +818,11 @@ elseEventsChainSatisfied = true;
 
 let isConditionTrue_0 = false;
 {
-gdjs.copyArray(runtimeScene.getObjects("controller"), gdjs.bossfight2Code.GDcontrollerObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDcontrollerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDcontrollerObjects1[i].getBehavior("Scale").setScale(0.4);
+gdjs.copyArray(runtimeScene.getObjects("controller"), gdjs.bossfightCode.GDcontrollerObjects1);
+{for(var i = 0, len = gdjs.bossfightCode.GDcontrollerObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDcontrollerObjects1[i].getBehavior("Scale").setScale(0.4);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -920,22 +830,22 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("ThePainter"), gdjs.bossfight2Code.GDThePainterObjects1);
+gdjs.copyArray(runtimeScene.getObjects("KingCarlos"), gdjs.bossfightCode.GDKingCarlosObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDThePainterObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDThePainterObjects1[i].getBehavior("Health").IsDead(null) ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDKingCarlosObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDKingCarlosObjects1[i].getBehavior("Health").IsDead(null) ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDThePainterObjects1[k] = gdjs.bossfight2Code.GDThePainterObjects1[i];
+        gdjs.bossfightCode.GDKingCarlosObjects1[k] = gdjs.bossfightCode.GDKingCarlosObjects1[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDThePainterObjects1.length = k;
+gdjs.bossfightCode.GDKingCarlosObjects1.length = k;
 if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDThePainterObjects1 */
-{for(var i = 0, len = gdjs.bossfight2Code.GDThePainterObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDThePainterObjects1[i].deleteFromScene(runtimeScene);
+/* Reuse gdjs.bossfightCode.GDKingCarlosObjects1 */
+{for(var i = 0, len = gdjs.bossfightCode.GDKingCarlosObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDKingCarlosObjects1[i].deleteFromScene(runtimeScene);
 }
 }
 {gdjs.evtTools.sound.fadeMusicVolume(runtimeScene, 1, 0, 1.5);
@@ -944,8 +854,7 @@ if (isConditionTrue_0) {
 }
 
 { //Subevents
-gdjs.bossfight2Code.eventsList2(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
+gdjs.bossfightCode.eventsList2(runtimeScene);} //End of subevents
 }
 
 }
@@ -956,26 +865,25 @@ elseEventsChainSatisfied = true;
 
 let isConditionTrue_0 = false;
 {
-gdjs.copyArray(runtimeScene.getObjects("NewText3"), gdjs.bossfight2Code.GDNewText3Objects1);
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
-gdjs.copyArray(runtimeScene.getObjects("ThePainter"), gdjs.bossfight2Code.GDThePainterObjects1);
-gdjs.copyArray(runtimeScene.getObjects("bosshptetx"), gdjs.bossfight2Code.GDbosshptetxObjects1);
-gdjs.copyArray(runtimeScene.getObjects("controller"), gdjs.bossfight2Code.GDcontrollerObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDbosshptetxObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDbosshptetxObjects1[i].getBehavior("Text").setText(gdjs.evtTools.common.toString((( gdjs.bossfight2Code.GDThePainterObjects1.length === 0 ) ? 0 :gdjs.bossfight2Code.GDThePainterObjects1[0].getBehavior("Health").Health(null))) + "/100");
+gdjs.copyArray(runtimeScene.getObjects("KingCarlos"), gdjs.bossfightCode.GDKingCarlosObjects1);
+gdjs.copyArray(runtimeScene.getObjects("NewText3"), gdjs.bossfightCode.GDNewText3Objects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
+gdjs.copyArray(runtimeScene.getObjects("bosshptetx"), gdjs.bossfightCode.GDbosshptetxObjects1);
+gdjs.copyArray(runtimeScene.getObjects("controller"), gdjs.bossfightCode.GDcontrollerObjects1);
+{for(var i = 0, len = gdjs.bossfightCode.GDbosshptetxObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDbosshptetxObjects1[i].getBehavior("Text").setText(gdjs.evtTools.common.toString((( gdjs.bossfightCode.GDKingCarlosObjects1.length === 0 ) ? 0 :gdjs.bossfightCode.GDKingCarlosObjects1[0].getBehavior("Health").Health(null))) + "/100");
 }
 }
-{for(var i = 0, len = gdjs.bossfight2Code.GDNewText3Objects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDNewText3Objects1[i].getBehavior("Text").setText(gdjs.evtTools.common.toString((( gdjs.bossfight2Code.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.bossfight2Code.GDPlayerObjects1[0].getBehavior("Health").Health(null))) + "/10");
+{for(var i = 0, len = gdjs.bossfightCode.GDNewText3Objects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDNewText3Objects1[i].getBehavior("Text").setText(gdjs.evtTools.common.toString((( gdjs.bossfightCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.bossfightCode.GDPlayerObjects1[0].getBehavior("Health").Health(null))) + "/10");
 }
 }
-{for(var i = 0, len = gdjs.bossfight2Code.GDcontrollerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDcontrollerObjects1[i].rotate(100, runtimeScene);
+{for(var i = 0, len = gdjs.bossfightCode.GDcontrollerObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDcontrollerObjects1[i].rotate(100, runtimeScene);
 }
 }
-{runtimeScene.getGame().getVariables().getFromIndex(1).setNumber((( gdjs.bossfight2Code.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.bossfight2Code.GDPlayerObjects1[0].getBehavior("Health").Health(null)));
+{runtimeScene.getGame().getVariables().getFromIndex(1).setNumber((( gdjs.bossfightCode.GDPlayerObjects1.length === 0 ) ? 0 :gdjs.bossfightCode.GDPlayerObjects1[0].getBehavior("Health").Health(null)));
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -983,30 +891,29 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("ThePainter"), gdjs.bossfight2Code.GDThePainterObjects1);
+gdjs.copyArray(runtimeScene.getObjects("KingCarlos"), gdjs.bossfightCode.GDKingCarlosObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDThePainterObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDThePainterObjects1[i].getBehavior("Health").IsJustDodged(null) ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDKingCarlosObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDKingCarlosObjects1[i].getBehavior("Health").IsJustDodged(null) ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDThePainterObjects1[k] = gdjs.bossfight2Code.GDThePainterObjects1[i];
+        gdjs.bossfightCode.GDKingCarlosObjects1[k] = gdjs.bossfightCode.GDKingCarlosObjects1[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDThePainterObjects1.length = k;
+gdjs.bossfightCode.GDKingCarlosObjects1.length = k;
 if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDThePainterObjects1 */
-gdjs.bossfight2Code.GDNewTextObjects1.length = 0;
+/* Reuse gdjs.bossfightCode.GDKingCarlosObjects1 */
+gdjs.bossfightCode.GDNewTextObjects1.length = 0;
 
 {gdjs.evtTools.sound.playSound(runtimeScene, "Lose 6.aac", false, 100, 1);
 }
-{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewTextObjects1Objects, (( gdjs.bossfight2Code.GDThePainterObjects1.length === 0 ) ? 0 :gdjs.bossfight2Code.GDThePainterObjects1[0].getPointX("")), (( gdjs.bossfight2Code.GDThePainterObjects1.length === 0 ) ? 0 :gdjs.bossfight2Code.GDThePainterObjects1[0].getPointY("")) - 10, "");
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDNewTextObjects1Objects, (( gdjs.bossfightCode.GDKingCarlosObjects1.length === 0 ) ? 0 :gdjs.bossfightCode.GDKingCarlosObjects1[0].getPointX("")), (( gdjs.bossfightCode.GDKingCarlosObjects1.length === 0 ) ? 0 :gdjs.bossfightCode.GDKingCarlosObjects1[0].getPointY("")) - 10, "");
 }
 
 { //Subevents
-gdjs.bossfight2Code.eventsList4(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
+gdjs.bossfightCode.eventsList4(runtimeScene);} //End of subevents
 }
 
 }
@@ -1014,19 +921,18 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
-gdjs.copyArray(runtimeScene.getObjects("ThePainter"), gdjs.bossfight2Code.GDThePainterObjects1);
+gdjs.copyArray(runtimeScene.getObjects("KingCarlos"), gdjs.bossfightCode.GDKingCarlosObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDThePainterObjects1Objects, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDPlayerObjects1Objects, false, runtimeScene, false);
+isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDKingCarlosObjects1Objects, gdjs.bossfightCode.mapOfGDgdjs_9546bossfightCode_9546GDPlayerObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDPlayerObjects1 */
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("Health").Hit(1, true, true, null);
+/* Reuse gdjs.bossfightCode.GDPlayerObjects1 */
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("Health").Hit(1, true, true, null);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1034,22 +940,21 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDPlayerObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("Health").IsJustDamaged(null) ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("Health").IsJustDamaged(null) ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDPlayerObjects1[k] = gdjs.bossfight2Code.GDPlayerObjects1[i];
+        gdjs.bossfightCode.GDPlayerObjects1[k] = gdjs.bossfightCode.GDPlayerObjects1[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDPlayerObjects1.length = k;
+gdjs.bossfightCode.GDPlayerObjects1.length = k;
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playSound(runtimeScene, "Death.mp3", false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1057,30 +962,29 @@ elseEventsChainSatisfied = true;
 
 {
 
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDPlayerObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("Health").IsDead(null) ) {
+for (var i = 0, k = 0, l = gdjs.bossfightCode.GDPlayerObjects1.length;i<l;++i) {
+    if ( gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("Health").IsDead(null) ) {
         isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDPlayerObjects1[k] = gdjs.bossfight2Code.GDPlayerObjects1[i];
+        gdjs.bossfightCode.GDPlayerObjects1[k] = gdjs.bossfightCode.GDPlayerObjects1[i];
         ++k;
     }
 }
-gdjs.bossfight2Code.GDPlayerObjects1.length = k;
+gdjs.bossfightCode.GDPlayerObjects1.length = k;
 if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDPlayerObjects1 */
+/* Reuse gdjs.bossfightCode.GDPlayerObjects1 */
 {gdjs.evtTools.sound.playSound(runtimeScene, "Death.mp3", false, 100, 1);
 }
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects1[i].deleteFromScene(runtimeScene);
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects1[i].deleteFromScene(runtimeScene);
 }
 }
 
 { //Subevents
-gdjs.bossfight2Code.eventsList6(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
+gdjs.bossfightCode.eventsList6(runtimeScene);} //End of subevents
 }
 
 }
@@ -1093,19 +997,18 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("FireButton"), gdjs.bossfight2Code.GDFireButtonObjects1);
-gdjs.copyArray(runtimeScene.getObjects("FlatDarkJoystick"), gdjs.bossfight2Code.GDFlatDarkJoystickObjects1);
+gdjs.copyArray(runtimeScene.getObjects("FireButton"), gdjs.bossfightCode.GDFireButtonObjects1);
+gdjs.copyArray(runtimeScene.getObjects("FlatDarkJoystick"), gdjs.bossfightCode.GDFlatDarkJoystickObjects1);
 {gdjs.evtTools.runtimeScene.resetTimer(runtimeScene, "bs");
 }
-{for(var i = 0, len = gdjs.bossfight2Code.GDFireButtonObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDFireButtonObjects1[i].hide();
+{for(var i = 0, len = gdjs.bossfightCode.GDFireButtonObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDFireButtonObjects1[i].hide();
 }
 }
-{for(var i = 0, len = gdjs.bossfight2Code.GDFlatDarkJoystickObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[i].hide();
+{for(var i = 0, len = gdjs.bossfightCode.GDFlatDarkJoystickObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDFlatDarkJoystickObjects1[i].hide();
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1118,7 +1021,6 @@ let isConditionTrue_0 = false;
 {
 {runtimeScene.getGame().getVariables().getFromIndex(0).setNumber(gdjs.evtTools.common.roundTo(gdjs.evtTools.runtimeScene.getTimerElapsedTimeInSeconds(runtimeScene, "bs"), 2));
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1129,12 +1031,11 @@ elseEventsChainSatisfied = true;
 
 let isConditionTrue_0 = false;
 {
-gdjs.copyArray(runtimeScene.getObjects("cp"), gdjs.bossfight2Code.GDcpObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDcpObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDcpObjects1[i].getBehavior("Text").setText(runtimeScene.getGame().getVariables().getFromIndex(0).getAsString());
+gdjs.copyArray(runtimeScene.getObjects("cp"), gdjs.bossfightCode.GDcpObjects1);
+{for(var i = 0, len = gdjs.bossfightCode.GDcpObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDcpObjects1[i].getBehavior("Text").setText(runtimeScene.getGame().getVariables().getFromIndex(0).getAsString());
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1147,17 +1048,16 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.systemInfo.isMobile();
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("FireButton"), gdjs.bossfight2Code.GDFireButtonObjects1);
-gdjs.copyArray(runtimeScene.getObjects("FlatDarkJoystick"), gdjs.bossfight2Code.GDFlatDarkJoystickObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDFireButtonObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDFireButtonObjects1[i].hide(false);
+gdjs.copyArray(runtimeScene.getObjects("FireButton"), gdjs.bossfightCode.GDFireButtonObjects1);
+gdjs.copyArray(runtimeScene.getObjects("FlatDarkJoystick"), gdjs.bossfightCode.GDFlatDarkJoystickObjects1);
+{for(var i = 0, len = gdjs.bossfightCode.GDFireButtonObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDFireButtonObjects1[i].hide(false);
 }
 }
-{for(var i = 0, len = gdjs.bossfight2Code.GDFlatDarkJoystickObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDFlatDarkJoystickObjects1[i].hide(false);
+{for(var i = 0, len = gdjs.bossfightCode.GDFlatDarkJoystickObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDFlatDarkJoystickObjects1[i].hide(false);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1171,14 +1071,13 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "z");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24405196);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(26131188);
 }
 }
 if (isConditionTrue_0) {
 
 { //Subevents
-gdjs.bossfight2Code.eventsList7(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
+gdjs.bossfightCode.eventsList7(runtimeScene);} //End of subevents
 }
 
 }
@@ -1189,12 +1088,11 @@ elseEventsChainSatisfied = true;
 
 let isConditionTrue_0 = false;
 {
-gdjs.copyArray(runtimeScene.getObjects("NewTiledSprite3"), gdjs.bossfight2Code.GDNewTiledSprite3Objects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDNewTiledSprite3Objects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDNewTiledSprite3Objects1[i].setXOffset(gdjs.bossfight2Code.GDNewTiledSprite3Objects1[i].getXOffset() + (0.1));
+gdjs.copyArray(runtimeScene.getObjects("NewTiledSprite3"), gdjs.bossfightCode.GDNewTiledSprite3Objects1);
+{for(var i = 0, len = gdjs.bossfightCode.GDNewTiledSprite3Objects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDNewTiledSprite3Objects1[i].setXOffset(gdjs.bossfightCode.GDNewTiledSprite3Objects1[i].getXOffset() + (0.1));
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1207,12 +1105,11 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "d");
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateControl("Right");
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateControl("Right");
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1225,178 +1122,11 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "a");
 if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateControl("Left");
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfightCode.GDPlayerObjects1);
+{for(var i = 0, len = gdjs.bossfightCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.bossfightCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateControl("Left");
 }
 }
-elseEventsChainSatisfied = true;
-}
-
-}
-
-
-{
-
-gdjs.copyArray(runtimeScene.getObjects("NewTiledSprite5"), gdjs.bossfight2Code.GDNewTiledSprite5Objects1);
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDPlayerObjects1Objects, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewTiledSprite5Objects1Objects, false, runtimeScene, false);
-if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("ThePainter"), gdjs.bossfight2Code.GDThePainterObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDThePainterObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDThePainterObjects1[i].getBehavior("Flippable").flipX(true);
-}
-}
-elseEventsChainSatisfied = true;
-}
-
-}
-
-
-{
-
-gdjs.copyArray(runtimeScene.getObjects("NewTiledSprite5"), gdjs.bossfight2Code.GDNewTiledSprite5Objects1);
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDPlayerObjects1Objects, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewTiledSprite5Objects1Objects, true, runtimeScene, false);
-if (isConditionTrue_0) {
-gdjs.copyArray(runtimeScene.getObjects("ThePainter"), gdjs.bossfight2Code.GDThePainterObjects1);
-{for(var i = 0, len = gdjs.bossfight2Code.GDThePainterObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDThePainterObjects1[i].getBehavior("Flippable").flipX(false);
-}
-}
-elseEventsChainSatisfied = true;
-}
-
-}
-
-
-{
-
-gdjs.copyArray(runtimeScene.getObjects("NewSprite"), gdjs.bossfight2Code.GDNewSpriteObjects1);
-gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.bossfight2Code.GDPlayerObjects1);
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewSpriteObjects1Objects, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDPlayerObjects1Objects, false, runtimeScene, false);
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24394556);
-}
-}
-if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDPlayerObjects1 */
-{for(var i = 0, len = gdjs.bossfight2Code.GDPlayerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDPlayerObjects1[i].getBehavior("Health").Hit(1, true, true, null);
-}
-}
-{gdjs.evtTools.sound.playSound(runtimeScene, "Death.mp3", false, 100, 1);
-}
-elseEventsChainSatisfied = true;
-}
-
-}
-
-
-{
-
-gdjs.copyArray(runtimeScene.getObjects("ThePainter"), gdjs.bossfight2Code.GDThePainterObjects1);
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDThePainterObjects1.length;i<l;++i) {
-    if ( !(gdjs.bossfight2Code.GDThePainterObjects1[i].getBehavior("Flippable").isFlippedX()) ) {
-        isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDThePainterObjects1[k] = gdjs.bossfight2Code.GDThePainterObjects1[i];
-        ++k;
-    }
-}
-gdjs.bossfight2Code.GDThePainterObjects1.length = k;
-if (isConditionTrue_0) {
-
-{ //Subevents
-gdjs.bossfight2Code.eventsList8(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
-}
-
-}
-
-
-{
-
-gdjs.copyArray(runtimeScene.getObjects("ThePainter"), gdjs.bossfight2Code.GDThePainterObjects1);
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-for (var i = 0, k = 0, l = gdjs.bossfight2Code.GDThePainterObjects1.length;i<l;++i) {
-    if ( gdjs.bossfight2Code.GDThePainterObjects1[i].getBehavior("Flippable").isFlippedX() ) {
-        isConditionTrue_0 = true;
-        gdjs.bossfight2Code.GDThePainterObjects1[k] = gdjs.bossfight2Code.GDThePainterObjects1[i];
-        ++k;
-    }
-}
-gdjs.bossfight2Code.GDThePainterObjects1.length = k;
-if (isConditionTrue_0) {
-
-{ //Subevents
-gdjs.bossfight2Code.eventsList9(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
-}
-
-}
-
-
-{
-
-gdjs.copyArray(runtimeScene.getObjects("NewSprite"), gdjs.bossfight2Code.GDNewSpriteObjects1);
-gdjs.copyArray(runtimeScene.getObjects("controller"), gdjs.bossfight2Code.GDcontrollerObjects1);
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDcontrollerObjects1Objects, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDNewSpriteObjects1Objects, false, runtimeScene, false);
-if (isConditionTrue_0) {
-isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24414820);
-}
-}
-if (isConditionTrue_0) {
-/* Reuse gdjs.bossfight2Code.GDNewSpriteObjects1 */
-/* Reuse gdjs.bossfight2Code.GDcontrollerObjects1 */
-gdjs.bossfight2Code.GDexplosionObjects1.length = 0;
-
-{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.bossfight2Code.mapOfGDgdjs_9546bossfight2Code_9546GDexplosionObjects1Objects, (( gdjs.bossfight2Code.GDNewSpriteObjects1.length === 0 ) ? 0 :gdjs.bossfight2Code.GDNewSpriteObjects1[0].getPointX("")), (( gdjs.bossfight2Code.GDNewSpriteObjects1.length === 0 ) ? 0 :gdjs.bossfight2Code.GDNewSpriteObjects1[0].getPointY("")) - 10, "");
-}
-{for(var i = 0, len = gdjs.bossfight2Code.GDcontrollerObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDcontrollerObjects1[i].deleteFromScene(runtimeScene);
-}
-}
-{for(var i = 0, len = gdjs.bossfight2Code.GDNewSpriteObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDNewSpriteObjects1[i].deleteFromScene(runtimeScene);
-}
-}
-{for(var i = 0, len = gdjs.bossfight2Code.GDexplosionObjects1.length ;i < len;++i) {
-    gdjs.bossfight2Code.GDexplosionObjects1[i].getBehavior("Scale").setScale(2);
-}
-}
-{gdjs.evtTools.sound.playSound(runtimeScene, "ssvid.app--deltarune-explosion-greenscreen.mp3", false, 100, 1);
-}
-elseEventsChainSatisfied = true;
-}
-
-}
-
-
-{
-
-
-let isConditionTrue_0 = false;
-{
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1404,177 +1134,159 @@ elseEventsChainSatisfied = true;
 
 };
 
-gdjs.bossfight2Code.func = function(runtimeScene) {
+gdjs.bossfightCode.func = function(runtimeScene) {
 runtimeScene.getOnceTriggers().startNewFrame();
 
-gdjs.bossfight2Code.GDNewTiledSpriteObjects1.length = 0;
-gdjs.bossfight2Code.GDNewTiledSpriteObjects2.length = 0;
-gdjs.bossfight2Code.GDNewTiledSpriteObjects3.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite2Objects1.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite2Objects2.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite2Objects3.length = 0;
-gdjs.bossfight2Code.GDPlayerObjects1.length = 0;
-gdjs.bossfight2Code.GDPlayerObjects2.length = 0;
-gdjs.bossfight2Code.GDPlayerObjects3.length = 0;
-gdjs.bossfight2Code.GDFlatDarkJoystickObjects1.length = 0;
-gdjs.bossfight2Code.GDFlatDarkJoystickObjects2.length = 0;
-gdjs.bossfight2Code.GDFlatDarkJoystickObjects3.length = 0;
-gdjs.bossfight2Code.GDBerryObjects1.length = 0;
-gdjs.bossfight2Code.GDBerryObjects2.length = 0;
-gdjs.bossfight2Code.GDBerryObjects3.length = 0;
-gdjs.bossfight2Code.GDBerryNormalSpawnObjects1.length = 0;
-gdjs.bossfight2Code.GDBerryNormalSpawnObjects2.length = 0;
-gdjs.bossfight2Code.GDBerryNormalSpawnObjects3.length = 0;
-gdjs.bossfight2Code.GDbosshptetxObjects1.length = 0;
-gdjs.bossfight2Code.GDbosshptetxObjects2.length = 0;
-gdjs.bossfight2Code.GDbosshptetxObjects3.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite4Objects1.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite4Objects2.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite4Objects3.length = 0;
-gdjs.bossfight2Code.GDSpeedySpawnerObjects1.length = 0;
-gdjs.bossfight2Code.GDSpeedySpawnerObjects2.length = 0;
-gdjs.bossfight2Code.GDSpeedySpawnerObjects3.length = 0;
-gdjs.bossfight2Code.GDSpeedyObjects1.length = 0;
-gdjs.bossfight2Code.GDSpeedyObjects2.length = 0;
-gdjs.bossfight2Code.GDSpeedyObjects3.length = 0;
-gdjs.bossfight2Code.GDcpObjects1.length = 0;
-gdjs.bossfight2Code.GDcpObjects2.length = 0;
-gdjs.bossfight2Code.GDcpObjects3.length = 0;
-gdjs.bossfight2Code.GDPhysiscsObjects1.length = 0;
-gdjs.bossfight2Code.GDPhysiscsObjects2.length = 0;
-gdjs.bossfight2Code.GDPhysiscsObjects3.length = 0;
-gdjs.bossfight2Code.GDRNGBerryObjects1.length = 0;
-gdjs.bossfight2Code.GDRNGBerryObjects2.length = 0;
-gdjs.bossfight2Code.GDRNGBerryObjects3.length = 0;
-gdjs.bossfight2Code.GDrngspawnObjects1.length = 0;
-gdjs.bossfight2Code.GDrngspawnObjects2.length = 0;
-gdjs.bossfight2Code.GDrngspawnObjects3.length = 0;
-gdjs.bossfight2Code.GDExplotionObjects1.length = 0;
-gdjs.bossfight2Code.GDExplotionObjects2.length = 0;
-gdjs.bossfight2Code.GDExplotionObjects3.length = 0;
-gdjs.bossfight2Code.GDKingCarlosObjects1.length = 0;
-gdjs.bossfight2Code.GDKingCarlosObjects2.length = 0;
-gdjs.bossfight2Code.GDKingCarlosObjects3.length = 0;
-gdjs.bossfight2Code.GDPlayer2Objects1.length = 0;
-gdjs.bossfight2Code.GDPlayer2Objects2.length = 0;
-gdjs.bossfight2Code.GDPlayer2Objects3.length = 0;
-gdjs.bossfight2Code.GDFireButtonObjects1.length = 0;
-gdjs.bossfight2Code.GDFireButtonObjects2.length = 0;
-gdjs.bossfight2Code.GDFireButtonObjects3.length = 0;
-gdjs.bossfight2Code.GDcontrollerObjects1.length = 0;
-gdjs.bossfight2Code.GDcontrollerObjects2.length = 0;
-gdjs.bossfight2Code.GDcontrollerObjects3.length = 0;
-gdjs.bossfight2Code.GDexplosionObjects1.length = 0;
-gdjs.bossfight2Code.GDexplosionObjects2.length = 0;
-gdjs.bossfight2Code.GDexplosionObjects3.length = 0;
-gdjs.bossfight2Code.GDbosstextObjects1.length = 0;
-gdjs.bossfight2Code.GDbosstextObjects2.length = 0;
-gdjs.bossfight2Code.GDbosstextObjects3.length = 0;
-gdjs.bossfight2Code.GDNewTextObjects1.length = 0;
-gdjs.bossfight2Code.GDNewTextObjects2.length = 0;
-gdjs.bossfight2Code.GDNewTextObjects3.length = 0;
-gdjs.bossfight2Code.GDNewText3Objects1.length = 0;
-gdjs.bossfight2Code.GDNewText3Objects2.length = 0;
-gdjs.bossfight2Code.GDNewText3Objects3.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite3Objects1.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite3Objects2.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite3Objects3.length = 0;
-gdjs.bossfight2Code.GDThePainterObjects1.length = 0;
-gdjs.bossfight2Code.GDThePainterObjects2.length = 0;
-gdjs.bossfight2Code.GDThePainterObjects3.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite5Objects1.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite5Objects2.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite5Objects3.length = 0;
-gdjs.bossfight2Code.GDNewSpriteObjects1.length = 0;
-gdjs.bossfight2Code.GDNewSpriteObjects2.length = 0;
-gdjs.bossfight2Code.GDNewSpriteObjects3.length = 0;
+gdjs.bossfightCode.GDNewTiledSpriteObjects1.length = 0;
+gdjs.bossfightCode.GDNewTiledSpriteObjects2.length = 0;
+gdjs.bossfightCode.GDNewTiledSpriteObjects3.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite2Objects1.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite2Objects2.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite2Objects3.length = 0;
+gdjs.bossfightCode.GDPlayerObjects1.length = 0;
+gdjs.bossfightCode.GDPlayerObjects2.length = 0;
+gdjs.bossfightCode.GDPlayerObjects3.length = 0;
+gdjs.bossfightCode.GDFlatDarkJoystickObjects1.length = 0;
+gdjs.bossfightCode.GDFlatDarkJoystickObjects2.length = 0;
+gdjs.bossfightCode.GDFlatDarkJoystickObjects3.length = 0;
+gdjs.bossfightCode.GDBerryObjects1.length = 0;
+gdjs.bossfightCode.GDBerryObjects2.length = 0;
+gdjs.bossfightCode.GDBerryObjects3.length = 0;
+gdjs.bossfightCode.GDBerryNormalSpawnObjects1.length = 0;
+gdjs.bossfightCode.GDBerryNormalSpawnObjects2.length = 0;
+gdjs.bossfightCode.GDBerryNormalSpawnObjects3.length = 0;
+gdjs.bossfightCode.GDbosshptetxObjects1.length = 0;
+gdjs.bossfightCode.GDbosshptetxObjects2.length = 0;
+gdjs.bossfightCode.GDbosshptetxObjects3.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite4Objects1.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite4Objects2.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite4Objects3.length = 0;
+gdjs.bossfightCode.GDSpeedySpawnerObjects1.length = 0;
+gdjs.bossfightCode.GDSpeedySpawnerObjects2.length = 0;
+gdjs.bossfightCode.GDSpeedySpawnerObjects3.length = 0;
+gdjs.bossfightCode.GDSpeedyObjects1.length = 0;
+gdjs.bossfightCode.GDSpeedyObjects2.length = 0;
+gdjs.bossfightCode.GDSpeedyObjects3.length = 0;
+gdjs.bossfightCode.GDcpObjects1.length = 0;
+gdjs.bossfightCode.GDcpObjects2.length = 0;
+gdjs.bossfightCode.GDcpObjects3.length = 0;
+gdjs.bossfightCode.GDPhysiscsObjects1.length = 0;
+gdjs.bossfightCode.GDPhysiscsObjects2.length = 0;
+gdjs.bossfightCode.GDPhysiscsObjects3.length = 0;
+gdjs.bossfightCode.GDRNGBerryObjects1.length = 0;
+gdjs.bossfightCode.GDRNGBerryObjects2.length = 0;
+gdjs.bossfightCode.GDRNGBerryObjects3.length = 0;
+gdjs.bossfightCode.GDrngspawnObjects1.length = 0;
+gdjs.bossfightCode.GDrngspawnObjects2.length = 0;
+gdjs.bossfightCode.GDrngspawnObjects3.length = 0;
+gdjs.bossfightCode.GDExplotionObjects1.length = 0;
+gdjs.bossfightCode.GDExplotionObjects2.length = 0;
+gdjs.bossfightCode.GDExplotionObjects3.length = 0;
+gdjs.bossfightCode.GDKingCarlosObjects1.length = 0;
+gdjs.bossfightCode.GDKingCarlosObjects2.length = 0;
+gdjs.bossfightCode.GDKingCarlosObjects3.length = 0;
+gdjs.bossfightCode.GDPlayer2Objects1.length = 0;
+gdjs.bossfightCode.GDPlayer2Objects2.length = 0;
+gdjs.bossfightCode.GDPlayer2Objects3.length = 0;
+gdjs.bossfightCode.GDFireButtonObjects1.length = 0;
+gdjs.bossfightCode.GDFireButtonObjects2.length = 0;
+gdjs.bossfightCode.GDFireButtonObjects3.length = 0;
+gdjs.bossfightCode.GDcontrollerObjects1.length = 0;
+gdjs.bossfightCode.GDcontrollerObjects2.length = 0;
+gdjs.bossfightCode.GDcontrollerObjects3.length = 0;
+gdjs.bossfightCode.GDexplosionObjects1.length = 0;
+gdjs.bossfightCode.GDexplosionObjects2.length = 0;
+gdjs.bossfightCode.GDexplosionObjects3.length = 0;
+gdjs.bossfightCode.GDbosstextObjects1.length = 0;
+gdjs.bossfightCode.GDbosstextObjects2.length = 0;
+gdjs.bossfightCode.GDbosstextObjects3.length = 0;
+gdjs.bossfightCode.GDNewTextObjects1.length = 0;
+gdjs.bossfightCode.GDNewTextObjects2.length = 0;
+gdjs.bossfightCode.GDNewTextObjects3.length = 0;
+gdjs.bossfightCode.GDNewText3Objects1.length = 0;
+gdjs.bossfightCode.GDNewText3Objects2.length = 0;
+gdjs.bossfightCode.GDNewText3Objects3.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite3Objects1.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite3Objects2.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite3Objects3.length = 0;
 
-gdjs.bossfight2Code.eventsList10(runtimeScene);
-gdjs.bossfight2Code.GDNewTiledSpriteObjects1.length = 0;
-gdjs.bossfight2Code.GDNewTiledSpriteObjects2.length = 0;
-gdjs.bossfight2Code.GDNewTiledSpriteObjects3.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite2Objects1.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite2Objects2.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite2Objects3.length = 0;
-gdjs.bossfight2Code.GDPlayerObjects1.length = 0;
-gdjs.bossfight2Code.GDPlayerObjects2.length = 0;
-gdjs.bossfight2Code.GDPlayerObjects3.length = 0;
-gdjs.bossfight2Code.GDFlatDarkJoystickObjects1.length = 0;
-gdjs.bossfight2Code.GDFlatDarkJoystickObjects2.length = 0;
-gdjs.bossfight2Code.GDFlatDarkJoystickObjects3.length = 0;
-gdjs.bossfight2Code.GDBerryObjects1.length = 0;
-gdjs.bossfight2Code.GDBerryObjects2.length = 0;
-gdjs.bossfight2Code.GDBerryObjects3.length = 0;
-gdjs.bossfight2Code.GDBerryNormalSpawnObjects1.length = 0;
-gdjs.bossfight2Code.GDBerryNormalSpawnObjects2.length = 0;
-gdjs.bossfight2Code.GDBerryNormalSpawnObjects3.length = 0;
-gdjs.bossfight2Code.GDbosshptetxObjects1.length = 0;
-gdjs.bossfight2Code.GDbosshptetxObjects2.length = 0;
-gdjs.bossfight2Code.GDbosshptetxObjects3.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite4Objects1.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite4Objects2.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite4Objects3.length = 0;
-gdjs.bossfight2Code.GDSpeedySpawnerObjects1.length = 0;
-gdjs.bossfight2Code.GDSpeedySpawnerObjects2.length = 0;
-gdjs.bossfight2Code.GDSpeedySpawnerObjects3.length = 0;
-gdjs.bossfight2Code.GDSpeedyObjects1.length = 0;
-gdjs.bossfight2Code.GDSpeedyObjects2.length = 0;
-gdjs.bossfight2Code.GDSpeedyObjects3.length = 0;
-gdjs.bossfight2Code.GDcpObjects1.length = 0;
-gdjs.bossfight2Code.GDcpObjects2.length = 0;
-gdjs.bossfight2Code.GDcpObjects3.length = 0;
-gdjs.bossfight2Code.GDPhysiscsObjects1.length = 0;
-gdjs.bossfight2Code.GDPhysiscsObjects2.length = 0;
-gdjs.bossfight2Code.GDPhysiscsObjects3.length = 0;
-gdjs.bossfight2Code.GDRNGBerryObjects1.length = 0;
-gdjs.bossfight2Code.GDRNGBerryObjects2.length = 0;
-gdjs.bossfight2Code.GDRNGBerryObjects3.length = 0;
-gdjs.bossfight2Code.GDrngspawnObjects1.length = 0;
-gdjs.bossfight2Code.GDrngspawnObjects2.length = 0;
-gdjs.bossfight2Code.GDrngspawnObjects3.length = 0;
-gdjs.bossfight2Code.GDExplotionObjects1.length = 0;
-gdjs.bossfight2Code.GDExplotionObjects2.length = 0;
-gdjs.bossfight2Code.GDExplotionObjects3.length = 0;
-gdjs.bossfight2Code.GDKingCarlosObjects1.length = 0;
-gdjs.bossfight2Code.GDKingCarlosObjects2.length = 0;
-gdjs.bossfight2Code.GDKingCarlosObjects3.length = 0;
-gdjs.bossfight2Code.GDPlayer2Objects1.length = 0;
-gdjs.bossfight2Code.GDPlayer2Objects2.length = 0;
-gdjs.bossfight2Code.GDPlayer2Objects3.length = 0;
-gdjs.bossfight2Code.GDFireButtonObjects1.length = 0;
-gdjs.bossfight2Code.GDFireButtonObjects2.length = 0;
-gdjs.bossfight2Code.GDFireButtonObjects3.length = 0;
-gdjs.bossfight2Code.GDcontrollerObjects1.length = 0;
-gdjs.bossfight2Code.GDcontrollerObjects2.length = 0;
-gdjs.bossfight2Code.GDcontrollerObjects3.length = 0;
-gdjs.bossfight2Code.GDexplosionObjects1.length = 0;
-gdjs.bossfight2Code.GDexplosionObjects2.length = 0;
-gdjs.bossfight2Code.GDexplosionObjects3.length = 0;
-gdjs.bossfight2Code.GDbosstextObjects1.length = 0;
-gdjs.bossfight2Code.GDbosstextObjects2.length = 0;
-gdjs.bossfight2Code.GDbosstextObjects3.length = 0;
-gdjs.bossfight2Code.GDNewTextObjects1.length = 0;
-gdjs.bossfight2Code.GDNewTextObjects2.length = 0;
-gdjs.bossfight2Code.GDNewTextObjects3.length = 0;
-gdjs.bossfight2Code.GDNewText3Objects1.length = 0;
-gdjs.bossfight2Code.GDNewText3Objects2.length = 0;
-gdjs.bossfight2Code.GDNewText3Objects3.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite3Objects1.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite3Objects2.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite3Objects3.length = 0;
-gdjs.bossfight2Code.GDThePainterObjects1.length = 0;
-gdjs.bossfight2Code.GDThePainterObjects2.length = 0;
-gdjs.bossfight2Code.GDThePainterObjects3.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite5Objects1.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite5Objects2.length = 0;
-gdjs.bossfight2Code.GDNewTiledSprite5Objects3.length = 0;
-gdjs.bossfight2Code.GDNewSpriteObjects1.length = 0;
-gdjs.bossfight2Code.GDNewSpriteObjects2.length = 0;
-gdjs.bossfight2Code.GDNewSpriteObjects3.length = 0;
+gdjs.bossfightCode.eventsList8(runtimeScene);
+gdjs.bossfightCode.GDNewTiledSpriteObjects1.length = 0;
+gdjs.bossfightCode.GDNewTiledSpriteObjects2.length = 0;
+gdjs.bossfightCode.GDNewTiledSpriteObjects3.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite2Objects1.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite2Objects2.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite2Objects3.length = 0;
+gdjs.bossfightCode.GDPlayerObjects1.length = 0;
+gdjs.bossfightCode.GDPlayerObjects2.length = 0;
+gdjs.bossfightCode.GDPlayerObjects3.length = 0;
+gdjs.bossfightCode.GDFlatDarkJoystickObjects1.length = 0;
+gdjs.bossfightCode.GDFlatDarkJoystickObjects2.length = 0;
+gdjs.bossfightCode.GDFlatDarkJoystickObjects3.length = 0;
+gdjs.bossfightCode.GDBerryObjects1.length = 0;
+gdjs.bossfightCode.GDBerryObjects2.length = 0;
+gdjs.bossfightCode.GDBerryObjects3.length = 0;
+gdjs.bossfightCode.GDBerryNormalSpawnObjects1.length = 0;
+gdjs.bossfightCode.GDBerryNormalSpawnObjects2.length = 0;
+gdjs.bossfightCode.GDBerryNormalSpawnObjects3.length = 0;
+gdjs.bossfightCode.GDbosshptetxObjects1.length = 0;
+gdjs.bossfightCode.GDbosshptetxObjects2.length = 0;
+gdjs.bossfightCode.GDbosshptetxObjects3.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite4Objects1.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite4Objects2.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite4Objects3.length = 0;
+gdjs.bossfightCode.GDSpeedySpawnerObjects1.length = 0;
+gdjs.bossfightCode.GDSpeedySpawnerObjects2.length = 0;
+gdjs.bossfightCode.GDSpeedySpawnerObjects3.length = 0;
+gdjs.bossfightCode.GDSpeedyObjects1.length = 0;
+gdjs.bossfightCode.GDSpeedyObjects2.length = 0;
+gdjs.bossfightCode.GDSpeedyObjects3.length = 0;
+gdjs.bossfightCode.GDcpObjects1.length = 0;
+gdjs.bossfightCode.GDcpObjects2.length = 0;
+gdjs.bossfightCode.GDcpObjects3.length = 0;
+gdjs.bossfightCode.GDPhysiscsObjects1.length = 0;
+gdjs.bossfightCode.GDPhysiscsObjects2.length = 0;
+gdjs.bossfightCode.GDPhysiscsObjects3.length = 0;
+gdjs.bossfightCode.GDRNGBerryObjects1.length = 0;
+gdjs.bossfightCode.GDRNGBerryObjects2.length = 0;
+gdjs.bossfightCode.GDRNGBerryObjects3.length = 0;
+gdjs.bossfightCode.GDrngspawnObjects1.length = 0;
+gdjs.bossfightCode.GDrngspawnObjects2.length = 0;
+gdjs.bossfightCode.GDrngspawnObjects3.length = 0;
+gdjs.bossfightCode.GDExplotionObjects1.length = 0;
+gdjs.bossfightCode.GDExplotionObjects2.length = 0;
+gdjs.bossfightCode.GDExplotionObjects3.length = 0;
+gdjs.bossfightCode.GDKingCarlosObjects1.length = 0;
+gdjs.bossfightCode.GDKingCarlosObjects2.length = 0;
+gdjs.bossfightCode.GDKingCarlosObjects3.length = 0;
+gdjs.bossfightCode.GDPlayer2Objects1.length = 0;
+gdjs.bossfightCode.GDPlayer2Objects2.length = 0;
+gdjs.bossfightCode.GDPlayer2Objects3.length = 0;
+gdjs.bossfightCode.GDFireButtonObjects1.length = 0;
+gdjs.bossfightCode.GDFireButtonObjects2.length = 0;
+gdjs.bossfightCode.GDFireButtonObjects3.length = 0;
+gdjs.bossfightCode.GDcontrollerObjects1.length = 0;
+gdjs.bossfightCode.GDcontrollerObjects2.length = 0;
+gdjs.bossfightCode.GDcontrollerObjects3.length = 0;
+gdjs.bossfightCode.GDexplosionObjects1.length = 0;
+gdjs.bossfightCode.GDexplosionObjects2.length = 0;
+gdjs.bossfightCode.GDexplosionObjects3.length = 0;
+gdjs.bossfightCode.GDbosstextObjects1.length = 0;
+gdjs.bossfightCode.GDbosstextObjects2.length = 0;
+gdjs.bossfightCode.GDbosstextObjects3.length = 0;
+gdjs.bossfightCode.GDNewTextObjects1.length = 0;
+gdjs.bossfightCode.GDNewTextObjects2.length = 0;
+gdjs.bossfightCode.GDNewTextObjects3.length = 0;
+gdjs.bossfightCode.GDNewText3Objects1.length = 0;
+gdjs.bossfightCode.GDNewText3Objects2.length = 0;
+gdjs.bossfightCode.GDNewText3Objects3.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite3Objects1.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite3Objects2.length = 0;
+gdjs.bossfightCode.GDNewTiledSprite3Objects3.length = 0;
 
 
 return;
 
 }
 
-gdjs['bossfight2Code'] = gdjs.bossfight2Code;
+gdjs['bossfightCode'] = gdjs.bossfightCode;

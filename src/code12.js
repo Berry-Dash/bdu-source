@@ -1,89 +1,57 @@
-gdjs.loadingCode = {};
-gdjs.loadingCode.localVariables = [];
-gdjs.loadingCode.idToCallbackMap = new Map();
-gdjs.loadingCode.GDNewSpriteObjects1= [];
-gdjs.loadingCode.GDNewSpriteObjects2= [];
-gdjs.loadingCode.GDNewSpriteObjects3= [];
-gdjs.loadingCode.GDloadingObjects1= [];
-gdjs.loadingCode.GDloadingObjects2= [];
-gdjs.loadingCode.GDloadingObjects3= [];
+gdjs.BSRank2Code = {};
+gdjs.BSRank2Code.localVariables = [];
+gdjs.BSRank2Code.idToCallbackMap = new Map();
+gdjs.BSRank2Code.GDNewTextObjects1= [];
+gdjs.BSRank2Code.GDNewTextObjects2= [];
+gdjs.BSRank2Code.GDNewText2Objects1= [];
+gdjs.BSRank2Code.GDNewText2Objects2= [];
+gdjs.BSRank2Code.GDNewText3Objects1= [];
+gdjs.BSRank2Code.GDNewText3Objects2= [];
+gdjs.BSRank2Code.GDRedButtonObjects1= [];
+gdjs.BSRank2Code.GDRedButtonObjects2= [];
+gdjs.BSRank2Code.GDbackgroundObjects1= [];
+gdjs.BSRank2Code.GDbackgroundObjects2= [];
 
 
-gdjs.loadingCode.asyncCallback25307964 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.loadingCode.localVariables);
+gdjs.BSRank2Code.eventsList0 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("NewText2"), gdjs.BSRank2Code.GDNewText2Objects1);
+gdjs.copyArray(runtimeScene.getObjects("NewText3"), gdjs.BSRank2Code.GDNewText3Objects1);
+{for(var i = 0, len = gdjs.BSRank2Code.GDNewText2Objects1.length ;i < len;++i) {
+    gdjs.BSRank2Code.GDNewText2Objects1[i].getBehavior("Text").setText("Time: " + runtimeScene.getGame().getVariables().getFromIndex(0).getAsString());
+}
+}
+{for(var i = 0, len = gdjs.BSRank2Code.GDNewText3Objects1.length ;i < len;++i) {
+    gdjs.BSRank2Code.GDNewText3Objects1[i].getBehavior("Text").setText("Final Health: " + runtimeScene.getGame().getVariables().getFromIndex(1).getAsString());
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("RedButton"), gdjs.BSRank2Code.GDRedButtonObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.BSRank2Code.GDRedButtonObjects1.length;i<l;++i) {
+    if ( gdjs.BSRank2Code.GDRedButtonObjects1[i].IsClicked(null) ) {
+        isConditionTrue_0 = true;
+        gdjs.BSRank2Code.GDRedButtonObjects1[k] = gdjs.BSRank2Code.GDRedButtonObjects1[i];
+        ++k;
+    }
+}
+gdjs.BSRank2Code.GDRedButtonObjects1.length = k;
+if (isConditionTrue_0) {
 {gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "title official", false);
 }
-gdjs.loadingCode.localVariables.length = 0;
-}
-gdjs.loadingCode.idToCallbackMap.set(25307964, gdjs.loadingCode.asyncCallback25307964);
-gdjs.loadingCode.eventsList0 = function(runtimeScene, asyncObjectsList) {
-
-{
-
-
-{
-const parentAsyncObjectsList = asyncObjectsList;
-{
-const asyncObjectsList = gdjs.LongLivedObjectsList.from(parentAsyncObjectsList);
-asyncObjectsList.backupLocalVariablesContainers(gdjs.loadingCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.3), (runtimeScene) => (gdjs.loadingCode.asyncCallback25307964(runtimeScene, asyncObjectsList)), 25307964, asyncObjectsList);
-}
-}
-
-}
-
-
-};gdjs.loadingCode.asyncCallback25307396 = function (runtimeScene, asyncObjectsList) {
-asyncObjectsList.restoreLocalVariablesContainers(gdjs.loadingCode.localVariables);
-gdjs.copyArray(runtimeScene.getObjects("NewSprite"), gdjs.loadingCode.GDNewSpriteObjects2);
-gdjs.copyArray(runtimeScene.getObjects("loading"), gdjs.loadingCode.GDloadingObjects2);
-{for(var i = 0, len = gdjs.loadingCode.GDNewSpriteObjects2.length ;i < len;++i) {
-    gdjs.loadingCode.GDNewSpriteObjects2[i].getBehavior("Tween").addObjectOpacityTween2("fade", 0, "linear", 0.2, true);
-}
-}
-{for(var i = 0, len = gdjs.loadingCode.GDloadingObjects2.length ;i < len;++i) {
-    gdjs.loadingCode.GDloadingObjects2[i].getBehavior("Tween").addObjectOpacityTween2("fade", 0, "linear", 0.2, true);
-}
-}
-
-{ //Subevents
-gdjs.loadingCode.eventsList0(runtimeScene, asyncObjectsList);} //End of subevents
-gdjs.loadingCode.localVariables.length = 0;
-}
-gdjs.loadingCode.idToCallbackMap.set(25307396, gdjs.loadingCode.asyncCallback25307396);
-gdjs.loadingCode.eventsList1 = function(runtimeScene) {
-
-{
-
-
-{
-{
-const asyncObjectsList = new gdjs.LongLivedObjectsList();
-asyncObjectsList.backupLocalVariablesContainers(gdjs.loadingCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(2), (runtimeScene) => (gdjs.loadingCode.asyncCallback25307396(runtimeScene, asyncObjectsList)), 25307396, asyncObjectsList);
-}
-}
-
-}
-
-
-};gdjs.loadingCode.eventsList2 = function(runtimeScene) {
-
-{
-
-
-let isConditionTrue_0 = false;
-isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
-if (isConditionTrue_0) {
-{gdjs.evtTools.sound.unloadAllAudio(runtimeScene);
-}
-{gdjs.evtTools.runtimeScene.prioritizeLoadingOfScene(runtimeScene, "Game");
-}
-
-{ //Subevents
-gdjs.loadingCode.eventsList1(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -96,7 +64,27 @@ let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
-elseEventsChainSatisfied = true;
+{gdjs.evtTools.sound.playMusic(runtimeScene, "Space Termites.mp3", true, 100, 1);
+}
+{runtimeScene.getGame().getVariables().getFromIndex(8).setBoolean(true);
+}
+{gdjs.evtTools.storage.writeNumberInJSONFile("bdu", "boss3", runtimeScene.getGame().getVariables().getFromIndex(8).getAsNumber());
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+gdjs.copyArray(runtimeScene.getObjects("background"), gdjs.BSRank2Code.GDbackgroundObjects1);
+{for(var i = 0, len = gdjs.BSRank2Code.GDbackgroundObjects1.length ;i < len;++i) {
+    gdjs.BSRank2Code.GDbackgroundObjects1[i].setXOffset(gdjs.BSRank2Code.GDbackgroundObjects1[i].getXOffset() + (1));
+}
+}
 }
 
 }
@@ -104,27 +92,35 @@ elseEventsChainSatisfied = true;
 
 };
 
-gdjs.loadingCode.func = function(runtimeScene) {
+gdjs.BSRank2Code.func = function(runtimeScene) {
 runtimeScene.getOnceTriggers().startNewFrame();
 
-gdjs.loadingCode.GDNewSpriteObjects1.length = 0;
-gdjs.loadingCode.GDNewSpriteObjects2.length = 0;
-gdjs.loadingCode.GDNewSpriteObjects3.length = 0;
-gdjs.loadingCode.GDloadingObjects1.length = 0;
-gdjs.loadingCode.GDloadingObjects2.length = 0;
-gdjs.loadingCode.GDloadingObjects3.length = 0;
+gdjs.BSRank2Code.GDNewTextObjects1.length = 0;
+gdjs.BSRank2Code.GDNewTextObjects2.length = 0;
+gdjs.BSRank2Code.GDNewText2Objects1.length = 0;
+gdjs.BSRank2Code.GDNewText2Objects2.length = 0;
+gdjs.BSRank2Code.GDNewText3Objects1.length = 0;
+gdjs.BSRank2Code.GDNewText3Objects2.length = 0;
+gdjs.BSRank2Code.GDRedButtonObjects1.length = 0;
+gdjs.BSRank2Code.GDRedButtonObjects2.length = 0;
+gdjs.BSRank2Code.GDbackgroundObjects1.length = 0;
+gdjs.BSRank2Code.GDbackgroundObjects2.length = 0;
 
-gdjs.loadingCode.eventsList2(runtimeScene);
-gdjs.loadingCode.GDNewSpriteObjects1.length = 0;
-gdjs.loadingCode.GDNewSpriteObjects2.length = 0;
-gdjs.loadingCode.GDNewSpriteObjects3.length = 0;
-gdjs.loadingCode.GDloadingObjects1.length = 0;
-gdjs.loadingCode.GDloadingObjects2.length = 0;
-gdjs.loadingCode.GDloadingObjects3.length = 0;
+gdjs.BSRank2Code.eventsList0(runtimeScene);
+gdjs.BSRank2Code.GDNewTextObjects1.length = 0;
+gdjs.BSRank2Code.GDNewTextObjects2.length = 0;
+gdjs.BSRank2Code.GDNewText2Objects1.length = 0;
+gdjs.BSRank2Code.GDNewText2Objects2.length = 0;
+gdjs.BSRank2Code.GDNewText3Objects1.length = 0;
+gdjs.BSRank2Code.GDNewText3Objects2.length = 0;
+gdjs.BSRank2Code.GDRedButtonObjects1.length = 0;
+gdjs.BSRank2Code.GDRedButtonObjects2.length = 0;
+gdjs.BSRank2Code.GDbackgroundObjects1.length = 0;
+gdjs.BSRank2Code.GDbackgroundObjects2.length = 0;
 
 
 return;
 
 }
 
-gdjs['loadingCode'] = gdjs.loadingCode;
+gdjs['BSRank2Code'] = gdjs.BSRank2Code;

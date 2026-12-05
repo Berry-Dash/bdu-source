@@ -70,12 +70,9 @@ gdjs.evtsExt__SmoothCamera__SmoothPlatformerCamera.SmoothPlatformerCamera = clas
     return true;
   }
 
-  // Network sync:
-  getNetworkSyncData(syncOptions) {
+  getProperties() {
     return {
-      ...super.getNetworkSyncData(syncOptions),
-      props: {
-        
+      
     PlatformerCharacter: this._behaviorData.PlatformerCharacter,
     SmoothCamera: this._behaviorData.SmoothCamera,
     JumpOriginY: this._behaviorData.JumpOriginY,
@@ -91,7 +88,14 @@ gdjs.evtsExt__SmoothCamera__SmoothPlatformerCamera.SmoothPlatformerCamera = clas
     AirDownwardSpeedMax: this._behaviorData.AirDownwardSpeedMax,
     FloorUpwardSpeedMax: this._behaviorData.FloorUpwardSpeedMax,
     FloorDownwardSpeedMax: this._behaviorData.FloorDownwardSpeedMax,
-      }
+    };
+  }
+
+  // Network sync:
+  getNetworkSyncData(syncOptions) {
+    return {
+      ...super.getNetworkSyncData(syncOptions),
+      props: this.getProperties()
     };
   }
   updateFromNetworkSyncData(networkSyncData, options) {
@@ -309,7 +313,6 @@ if (isConditionTrue_0) {
     gdjs.evtsExt__SmoothCamera__SmoothPlatformerCamera.SmoothPlatformerCamera.prototype.doStepPreEventsContext.GDObjectObjects1[i].getBehavior(eventsFunctionContext.getBehaviorName("SmoothCamera")).SetDownwardSpeedMax(eventsFunctionContext.getObjects("Object")[0].getBehavior(eventsFunctionContext.getBehaviorName("Behavior"))._getFloorDownwardSpeedMax(), eventsFunctionContext);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -391,7 +394,6 @@ if (isConditionTrue_0) {
     gdjs.evtsExt__SmoothCamera__SmoothPlatformerCamera.SmoothPlatformerCamera.prototype.doStepPreEventsContext.GDObjectObjects1[i].getBehavior(eventsFunctionContext.getBehaviorName("SmoothCamera")).SetDownwardSpeedMax(eventsFunctionContext.getObjects("Object")[0].getBehavior(eventsFunctionContext.getBehaviorName("Behavior"))._getAirDownwardSpeedMax(), eventsFunctionContext);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -439,7 +441,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }

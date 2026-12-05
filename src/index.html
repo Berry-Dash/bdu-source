@@ -32,6 +32,7 @@
 	<script src="libs/rbush.js" crossorigin="anonymous"></script>
 	<script src="AsyncTasksManager.js" crossorigin="anonymous"></script>
 	<script src="inputmanager.js" crossorigin="anonymous"></script>
+	<script src="inputfocusmanager.js" crossorigin="anonymous"></script>
 	<script src="jsonmanager.js" crossorigin="anonymous"></script>
 	<script src="Model3DManager.js" crossorigin="anonymous"></script>
 	<script src="ResourceLoader.js" crossorigin="anonymous"></script>
@@ -49,6 +50,7 @@
 	<script src="RuntimeCustomObjectLayer.js" crossorigin="anonymous"></script>
 	<script src="timer.js" crossorigin="anonymous"></script>
 	<script src="runtimewatermark.js" crossorigin="anonymous"></script>
+	<script src="named-easings-manager.js" crossorigin="anonymous"></script>
 	<script src="runtimegame.js" crossorigin="anonymous"></script>
 	<script src="variable.js" crossorigin="anonymous"></script>
 	<script src="variablescontainer.js" crossorigin="anonymous"></script>
@@ -195,9 +197,11 @@
 	<script src="gdjs-evtsext__health__health.js" crossorigin="anonymous"></script>
 	<script src="gdjs-evtsext__linearmovement__linearmovement.js" crossorigin="anonymous"></script>
 	<script src="gdjs-evtsext__objectspawner__objectspawner.js" crossorigin="anonymous"></script>
+	<script src="gdjs-evtsext__panelspritebutton__bitmaptextstylestate.js" crossorigin="anonymous"></script>
 	<script src="gdjs-evtsext__panelspritebutton__buttonfsm.js" crossorigin="anonymous"></script>
 	<script src="gdjs-evtsext__panelspritebutton__isingameedition-func.js" crossorigin="anonymous"></script>
 	<script src="gdjs-evtsext__panelspritebutton__panelspritebutton.js" crossorigin="anonymous"></script>
+	<script src="gdjs-evtsext__panelspritebutton__textstylestate.js" crossorigin="anonymous"></script>
 	<script src="gdjs-evtsext__repeateveryxseconds__deletetimer-func.js" crossorigin="anonymous"></script>
 	<script src="gdjs-evtsext__repeateveryxseconds__repeat-func.js" crossorigin="anonymous"></script>
 	<script src="gdjs-evtsext__repeateveryxseconds__repeatxtimes-func.js" crossorigin="anonymous"></script>
@@ -255,6 +259,8 @@
 	<script src="Extensions/PrimitiveDrawing/pixi-graphics-extras/graphics-extras.min.js" crossorigin="anonymous"></script>
 	<script src="Extensions/PrimitiveDrawing/shapepainterruntimeobject-pixi-renderer.js" crossorigin="anonymous"></script>
 	<script src="Extensions/PrimitiveDrawing/shapepainterruntimeobject.js" crossorigin="anonymous"></script>
+	<script src="Extensions/SaveState/SaveConfigurationRuntimeBehavior.js" crossorigin="anonymous"></script>
+	<script src="Extensions/SaveState/SaveStateTools.js" crossorigin="anonymous"></script>
 	<script src="Extensions/SystemInfo/systeminfotools.js" crossorigin="anonymous"></script>
 	<script src="Extensions/TextInput/textinputruntimeobject-pixi-renderer.js" crossorigin="anonymous"></script>
 	<script src="Extensions/TextInput/textinputruntimeobject.js" crossorigin="anonymous"></script>
@@ -293,6 +299,12 @@
 	<script src="code13.js" crossorigin="anonymous"></script>
 	<script src="code14.js" crossorigin="anonymous"></script>
 	<script src="code15.js" crossorigin="anonymous"></script>
+	<script src="code16.js" crossorigin="anonymous"></script>
+	<script src="code17.js" crossorigin="anonymous"></script>
+	<script src="code18.js" crossorigin="anonymous"></script>
+	<script src="code19.js" crossorigin="anonymous"></script>
+	<script src="code20.js" crossorigin="anonymous"></script>
+	<script src="code21.js" crossorigin="anonymous"></script>
 	<script src="data.js" crossorigin="anonymous"></script>
 
 
@@ -303,8 +315,16 @@
 	<script>
 
     (function() {
+        //Check the game files were all loaded (in a preview, they can be exported
+        //again while this page is still loading them).
+        if (!gdjs.projectData) {
+            throw new Error(
+                "The game data was not loaded: some files of the game are missing or could not be read."
+            );
+        }
+
         //Initialization
-        var game = new gdjs.RuntimeGame(gdjs.projectData, {});
+        var game = new gdjs.RuntimeGame(gdjs.projectData, gdjs.runtimeGameOptions);
 
         //Create a renderer
         game.getRenderer().createStandardCanvas(document.body);

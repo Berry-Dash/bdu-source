@@ -20,7 +20,6 @@ let isConditionTrue_0 = false;
 }
 {gdjs.evtTools.variable.variableRemoveChild(runtimeScene.getScene().getVariables().get("__RepeatEveryXSeconds").getChild("Repetitions"), eventsFunctionContext.getArgument("TimerName"));
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -57,7 +56,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }

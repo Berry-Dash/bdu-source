@@ -1,0 +1,12 @@
+[
+	{
+		"title": "Start",
+		"tags": "",
+		"body": "{\r\n  \"splashes\": [\r\n    \"Texto de splash 1\",\r\n    \"Texto de splash 2\",\r\n    \"Texto de splash 3\"\r\n  ]\r\n}",
+		"position": {
+			"x": 366,
+			"y": 208
+		},
+		"colorID": 0
+	}
+]

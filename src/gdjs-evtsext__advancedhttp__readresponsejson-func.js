@@ -9,7 +9,7 @@ gdjs.evtsExt__AdvancedHTTP__ReadResponseJSON = {};
 gdjs.evtsExt__AdvancedHTTP__ReadResponseJSON.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__AdvancedHTTP__ReadResponseJSON.userFunc0xbeb480 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__AdvancedHTTP__ReadResponseJSON.userFunc0x26384f8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const logger = (this.logger || (this.logger = new gdjs.Logger("Advanced HTTP")));
 const advancedHTTP = (gdjs._advancedHTTP || (gdjs._advancedHTTP = { responses: new Map(), id: 1 }));
@@ -58,7 +58,7 @@ gdjs.evtsExt__AdvancedHTTP__ReadResponseJSON.eventsList0 = function(runtimeScene
 {
 
 
-gdjs.evtsExt__AdvancedHTTP__ReadResponseJSON.userFunc0xbeb480(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__AdvancedHTTP__ReadResponseJSON.userFunc0x26384f8(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -95,7 +95,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }

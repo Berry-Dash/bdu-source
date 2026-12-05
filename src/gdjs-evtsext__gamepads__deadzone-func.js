@@ -9,7 +9,7 @@ gdjs.evtsExt__Gamepads__Deadzone = {};
 gdjs.evtsExt__Gamepads__Deadzone.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__Gamepads__Deadzone.userFunc0x116abc8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__Gamepads__Deadzone.userFunc0x24ba3b8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 
 const playerId = eventsFunctionContext.getArgument("PlayerId") - 1;
@@ -22,7 +22,6 @@ gdjs.evtsExt__Gamepads__Deadzone.eventsList0 = function(runtimeScene, eventsFunc
 
 let isConditionTrue_0 = false;
 {
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -31,7 +30,7 @@ elseEventsChainSatisfied = true;
 {
 
 
-gdjs.evtsExt__Gamepads__Deadzone.userFunc0x116abc8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__Gamepads__Deadzone.userFunc0x24ba3b8(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -67,7 +66,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }

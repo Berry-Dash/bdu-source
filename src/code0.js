@@ -68,9 +68,9 @@ gdjs.GameCode.GDpoisonberryObjects3= [];
 gdjs.GameCode.GDNewSprite2Objects1= [];
 gdjs.GameCode.GDNewSprite2Objects2= [];
 gdjs.GameCode.GDNewSprite2Objects3= [];
-gdjs.GameCode.GDdoublejumpberryObjects1= [];
-gdjs.GameCode.GDdoublejumpberryObjects2= [];
-gdjs.GameCode.GDdoublejumpberryObjects3= [];
+gdjs.GameCode.GDDualBerryObjects1= [];
+gdjs.GameCode.GDDualBerryObjects2= [];
+gdjs.GameCode.GDDualBerryObjects3= [];
 gdjs.GameCode.GDnojumpberryObjects1= [];
 gdjs.GameCode.GDnojumpberryObjects2= [];
 gdjs.GameCode.GDnojumpberryObjects3= [];
@@ -125,13 +125,40 @@ gdjs.GameCode.GDbjhgObjects3= [];
 gdjs.GameCode.GDCrystalBerryObjects1= [];
 gdjs.GameCode.GDCrystalBerryObjects2= [];
 gdjs.GameCode.GDCrystalBerryObjects3= [];
+gdjs.GameCode.GDhigh_9595scoreObjects1= [];
+gdjs.GameCode.GDhigh_9595scoreObjects2= [];
+gdjs.GameCode.GDhigh_9595scoreObjects3= [];
+gdjs.GameCode.GDAchievementObjects1= [];
+gdjs.GameCode.GDAchievementObjects2= [];
+gdjs.GameCode.GDAchievementObjects3= [];
+gdjs.GameCode.GDNewText4Objects1= [];
+gdjs.GameCode.GDNewText4Objects2= [];
+gdjs.GameCode.GDNewText4Objects3= [];
+gdjs.GameCode.GDachtextObjects1= [];
+gdjs.GameCode.GDachtextObjects2= [];
+gdjs.GameCode.GDachtextObjects3= [];
+gdjs.GameCode.GDBerry2Objects1= [];
+gdjs.GameCode.GDBerry2Objects2= [];
+gdjs.GameCode.GDBerry2Objects3= [];
+gdjs.GameCode.GDSaveObjects1= [];
+gdjs.GameCode.GDSaveObjects2= [];
+gdjs.GameCode.GDSaveObjects3= [];
+gdjs.GameCode.GDLoadObjects1= [];
+gdjs.GameCode.GDLoadObjects2= [];
+gdjs.GameCode.GDLoadObjects3= [];
+gdjs.GameCode.GDloadtextObjects1= [];
+gdjs.GameCode.GDloadtextObjects2= [];
+gdjs.GameCode.GDloadtextObjects3= [];
+gdjs.GameCode.GDsavetextObjects1= [];
+gdjs.GameCode.GDsavetextObjects2= [];
+gdjs.GameCode.GDsavetextObjects3= [];
 
 
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.GameCode.GDPlayerObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDBerryObjects1Objects = Hashtable.newFrom({"Berry": gdjs.GameCode.GDBerryObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.GameCode.GDPlayerObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDSpeedyObjects1Objects = Hashtable.newFrom({"Speedy": gdjs.GameCode.GDSpeedyObjects1});
-gdjs.GameCode.asyncCallback23848452 = function (runtimeScene, asyncObjectsList) {
+gdjs.GameCode.asyncCallback25421004 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("NewText2"), gdjs.GameCode.GDNewText2Objects2);
 
@@ -149,7 +176,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObje
 }
 gdjs.GameCode.localVariables.length = 0;
 }
-gdjs.GameCode.idToCallbackMap.set(23848452, gdjs.GameCode.asyncCallback23848452);
+gdjs.GameCode.idToCallbackMap.set(25421004, gdjs.GameCode.asyncCallback25421004);
 gdjs.GameCode.eventsList0 = function(runtimeScene) {
 
 {
@@ -161,7 +188,7 @@ const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
 for (const obj of gdjs.GameCode.GDNewText2Objects1) asyncObjectsList.addObject("NewText2", obj);
 for (const obj of gdjs.GameCode.GDPlayerObjects1) asyncObjectsList.addObject("Player", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber()), (runtimeScene) => (gdjs.GameCode.asyncCallback23848452(runtimeScene, asyncObjectsList)), 23848452, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(runtimeScene.getScene().getVariables().getFromIndex(1).getAsNumber()), (runtimeScene) => (gdjs.GameCode.asyncCallback25421004(runtimeScene, asyncObjectsList)), 25421004, asyncObjectsList);
 }
 }
 
@@ -170,7 +197,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(runt
 
 };gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.GameCode.GDPlayerObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDRNGBerryObjects1Objects = Hashtable.newFrom({"RNGBerry": gdjs.GameCode.GDRNGBerryObjects1});
-gdjs.GameCode.userFunc0x1dcd578 = function GDJSInlineCode(runtimeScene, objects) {
+gdjs.GameCode.userFunc0x130bdd0 = function GDJSInlineCode(runtimeScene, objects) {
 "use strict";
 // Obtenemos la escena actual
 const scene = runtimeScene;
@@ -179,7 +206,7 @@ const scene = runtimeScene;
 const minX = 0; // Límite izquierdo de aparición
 const maxX = scene.getGame().getGameResolutionWidth(); // Límite derecho (ancho de pantalla)
 const spawnY = -50; // Posición inicial (un poco arriba de la pantalla)
-const berryTypes = ["Berry", "RNGBerry", "Speedy", "glitchedberry", "poisonberry", "shadowberry", "MinusBerry", "nojumpberry", "CaffeineBerry", "GoodBerry", "ChromeBerry", "PurpleBerry", "LimeBerry", "CrystalBerry"];
+const berryTypes = ["Berry", "RNGBerry", "Speedy", "glitchedberry", "poisonberry", "shadowberry", "MinusBerry", "nojumpberry", "CaffeineBerry", "GoodBerry", "ChromeBerry", "PurpleBerry", "LimeBerry", "CrystalBerry", "DualBerry"];
 
 // Intervalo en segundos entre cada spawn
 const spawnInterval = 1.5;
@@ -225,7 +252,6 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {runtimeScene.getScene().getVariables().getFromIndex(0).add(5);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -241,7 +267,6 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {runtimeScene.getScene().getVariables().getFromIndex(0).sub(5);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -270,12 +295,11 @@ if (isConditionTrue_0) {
 gdjs.GameCode.GDcontrollerObjects2.length = 0;
 
 {for(var i = 0, len = gdjs.GameCode.GDPlayerObjects2.length ;i < len;++i) {
-    gdjs.GameCode.GDPlayerObjects2[i].getBehavior("FireBullet").Fire((gdjs.GameCode.GDPlayerObjects2[i].getPointX("")), (gdjs.GameCode.GDPlayerObjects2[i].getPointY("")) + 59, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDcontrollerObjects2Objects, 0, -(500), null);
+    gdjs.GameCode.GDPlayerObjects2[i].getBehavior("FireBullet").Fire((gdjs.GameCode.GDPlayerObjects2[i].getPointX("")), (gdjs.GameCode.GDPlayerObjects2[i].getPointY("")) + 59, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDcontrollerObjects2Objects, 0, -500, null);
 }
 }
 {gdjs.evtTools.sound.playSound(runtimeScene, "Woosh 3.aac", false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -305,7 +329,6 @@ gdjs.GameCode.GDcontrollerObjects1.length = 0;
 }
 {gdjs.evtTools.sound.playSound(runtimeScene, "Woosh 3.aac", false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -313,7 +336,7 @@ elseEventsChainSatisfied = true;
 
 };gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.GameCode.GDPlayerObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDglitchedberryObjects1Objects = Hashtable.newFrom({"glitchedberry": gdjs.GameCode.GDglitchedberryObjects1});
-gdjs.GameCode.asyncCallback23865516 = function (runtimeScene, asyncObjectsList) {
+gdjs.GameCode.asyncCallback25439804 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObjects2);
 
@@ -323,7 +346,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObje
 }
 gdjs.GameCode.localVariables.length = 0;
 }
-gdjs.GameCode.idToCallbackMap.set(23865516, gdjs.GameCode.asyncCallback23865516);
+gdjs.GameCode.idToCallbackMap.set(25439804, gdjs.GameCode.asyncCallback25439804);
 gdjs.GameCode.eventsList3 = function(runtimeScene) {
 
 {
@@ -334,7 +357,7 @@ gdjs.GameCode.eventsList3 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
 for (const obj of gdjs.GameCode.GDPlayerObjects1) asyncObjectsList.addObject("Player", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(5), (runtimeScene) => (gdjs.GameCode.asyncCallback23865516(runtimeScene, asyncObjectsList)), 23865516, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(5), (runtimeScene) => (gdjs.GameCode.asyncCallback25439804(runtimeScene, asyncObjectsList)), 25439804, asyncObjectsList);
 }
 }
 
@@ -342,14 +365,14 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(5), 
 
 
 };gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDcontrollerObjects1Objects = Hashtable.newFrom({"controller": gdjs.GameCode.GDcontrollerObjects1});
-gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDRNGBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDglitchedberryObjects1ObjectsGDgdjs_9546GameCode_9546GDSpeedyObjects1ObjectsGDgdjs_9546GameCode_9546GDshadowberryObjects1ObjectsGDgdjs_9546GameCode_9546GDpoisonberryObjects1ObjectsGDgdjs_9546GameCode_9546GDnojumpberryObjects1ObjectsGDgdjs_9546GameCode_9546GDdoublejumpberryObjects1ObjectsGDgdjs_9546GameCode_9546GDMinusBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDCaffeineBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDGoodBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDChromeBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDPurpleBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDLimeBerryObjects1Objects = Hashtable.newFrom({"RNGBerry": gdjs.GameCode.GDRNGBerryObjects1, "Berry": gdjs.GameCode.GDBerryObjects1, "glitchedberry": gdjs.GameCode.GDglitchedberryObjects1, "Speedy": gdjs.GameCode.GDSpeedyObjects1, "shadowberry": gdjs.GameCode.GDshadowberryObjects1, "poisonberry": gdjs.GameCode.GDpoisonberryObjects1, "nojumpberry": gdjs.GameCode.GDnojumpberryObjects1, "doublejumpberry": gdjs.GameCode.GDdoublejumpberryObjects1, "MinusBerry": gdjs.GameCode.GDMinusBerryObjects1, "CaffeineBerry": gdjs.GameCode.GDCaffeineBerryObjects1, "GoodBerry": gdjs.GameCode.GDGoodBerryObjects1, "ChromeBerry": gdjs.GameCode.GDChromeBerryObjects1, "PurpleBerry": gdjs.GameCode.GDPurpleBerryObjects1, "LimeBerry": gdjs.GameCode.GDLimeBerryObjects1});
+gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDRNGBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDglitchedberryObjects1ObjectsGDgdjs_9546GameCode_9546GDSpeedyObjects1ObjectsGDgdjs_9546GameCode_9546GDshadowberryObjects1ObjectsGDgdjs_9546GameCode_9546GDpoisonberryObjects1ObjectsGDgdjs_9546GameCode_9546GDnojumpberryObjects1ObjectsGDgdjs_9546GameCode_9546GDDualBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDMinusBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDCaffeineBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDGoodBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDChromeBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDPurpleBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDLimeBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDCrystalBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDBerry2Objects1Objects = Hashtable.newFrom({"RNGBerry": gdjs.GameCode.GDRNGBerryObjects1, "Berry": gdjs.GameCode.GDBerryObjects1, "glitchedberry": gdjs.GameCode.GDglitchedberryObjects1, "Speedy": gdjs.GameCode.GDSpeedyObjects1, "shadowberry": gdjs.GameCode.GDshadowberryObjects1, "poisonberry": gdjs.GameCode.GDpoisonberryObjects1, "nojumpberry": gdjs.GameCode.GDnojumpberryObjects1, "DualBerry": gdjs.GameCode.GDDualBerryObjects1, "MinusBerry": gdjs.GameCode.GDMinusBerryObjects1, "CaffeineBerry": gdjs.GameCode.GDCaffeineBerryObjects1, "GoodBerry": gdjs.GameCode.GDGoodBerryObjects1, "ChromeBerry": gdjs.GameCode.GDChromeBerryObjects1, "PurpleBerry": gdjs.GameCode.GDPurpleBerryObjects1, "LimeBerry": gdjs.GameCode.GDLimeBerryObjects1, "CrystalBerry": gdjs.GameCode.GDCrystalBerryObjects1, "Berry2": gdjs.GameCode.GDBerry2Objects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDexplosionObjects1Objects = Hashtable.newFrom({"explosion": gdjs.GameCode.GDexplosionObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDpoisonberryObjects1Objects = Hashtable.newFrom({"poisonberry": gdjs.GameCode.GDpoisonberryObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.GameCode.GDPlayerObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.GameCode.GDPlayerObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.GameCode.GDPlayerObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDnojumpberryObjects1Objects = Hashtable.newFrom({"nojumpberry": gdjs.GameCode.GDnojumpberryObjects1});
-gdjs.GameCode.asyncCallback23872860 = function (runtimeScene, asyncObjectsList) {
+gdjs.GameCode.asyncCallback25446116 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObjects2);
 
@@ -359,7 +382,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObje
 }
 gdjs.GameCode.localVariables.length = 0;
 }
-gdjs.GameCode.idToCallbackMap.set(23872860, gdjs.GameCode.asyncCallback23872860);
+gdjs.GameCode.idToCallbackMap.set(25446116, gdjs.GameCode.asyncCallback25446116);
 gdjs.GameCode.eventsList4 = function(runtimeScene) {
 
 {
@@ -370,7 +393,7 @@ gdjs.GameCode.eventsList4 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
 for (const obj of gdjs.GameCode.GDPlayerObjects1) asyncObjectsList.addObject("Player", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(5), (runtimeScene) => (gdjs.GameCode.asyncCallback23872860(runtimeScene, asyncObjectsList)), 23872860, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(5), (runtimeScene) => (gdjs.GameCode.asyncCallback25446116(runtimeScene, asyncObjectsList)), 25446116, asyncObjectsList);
 }
 }
 
@@ -381,7 +404,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(5), 
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDMinusBerryObjects1Objects = Hashtable.newFrom({"MinusBerry": gdjs.GameCode.GDMinusBerryObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.GameCode.GDPlayerObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDCaffeineBerryObjects1Objects = Hashtable.newFrom({"CaffeineBerry": gdjs.GameCode.GDCaffeineBerryObjects1});
-gdjs.GameCode.asyncCallback23879636 = function (runtimeScene, asyncObjectsList) {
+gdjs.GameCode.asyncCallback25454348 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObjects2);
 
@@ -399,7 +422,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObje
 }
 gdjs.GameCode.localVariables.length = 0;
 }
-gdjs.GameCode.idToCallbackMap.set(23879636, gdjs.GameCode.asyncCallback23879636);
+gdjs.GameCode.idToCallbackMap.set(25454348, gdjs.GameCode.asyncCallback25454348);
 gdjs.GameCode.eventsList5 = function(runtimeScene) {
 
 {
@@ -410,7 +433,7 @@ gdjs.GameCode.eventsList5 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
 for (const obj of gdjs.GameCode.GDPlayerObjects1) asyncObjectsList.addObject("Player", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(5), (runtimeScene) => (gdjs.GameCode.asyncCallback23879636(runtimeScene, asyncObjectsList)), 23879636, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(5), (runtimeScene) => (gdjs.GameCode.asyncCallback25454348(runtimeScene, asyncObjectsList)), 25454348, asyncObjectsList);
 }
 }
 
@@ -431,7 +454,6 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playMusicOnChannel(runtimeScene, "Pixel Peeker Polka faster.mp3", 1, false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -447,7 +469,6 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playMusicOnChannel(runtimeScene, "cool song leaked.mp3", 1, false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -463,7 +484,6 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playMusicOnChannel(runtimeScene, "so disco retro.mp3", 1, false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -479,7 +499,6 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playMusicOnChannel(runtimeScene, "chuckle park.mp3", 1, false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -495,7 +514,6 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playMusicOnChannel(runtimeScene, "GOLF CENTRAL.mp3", 1, false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -511,7 +529,6 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playMusicOnChannel(runtimeScene, "void.mp3", 1, false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -527,7 +544,6 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playMusicOnChannel(runtimeScene, "Long Night.mp3", 1, false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -543,7 +559,6 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playMusicOnChannel(runtimeScene, "www.ssvid.net--Blood-Drain-Again-Eltnum-Theme-Unknown-mp3.mp3", 1, false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -559,7 +574,6 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playMusicOnChannel(runtimeScene, "soda breakcore.mp3", 1, false, 100, 1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -567,7 +581,7 @@ elseEventsChainSatisfied = true;
 
 };gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.GameCode.GDPlayerObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDChromeBerryObjects1Objects = Hashtable.newFrom({"ChromeBerry": gdjs.GameCode.GDChromeBerryObjects1});
-gdjs.GameCode.asyncCallback23890236 = function (runtimeScene, asyncObjectsList) {
+gdjs.GameCode.asyncCallback25466988 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObjects2);
 
@@ -577,7 +591,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObje
 }
 gdjs.GameCode.localVariables.length = 0;
 }
-gdjs.GameCode.idToCallbackMap.set(23890236, gdjs.GameCode.asyncCallback23890236);
+gdjs.GameCode.idToCallbackMap.set(25466988, gdjs.GameCode.asyncCallback25466988);
 gdjs.GameCode.eventsList7 = function(runtimeScene) {
 
 {
@@ -588,7 +602,7 @@ gdjs.GameCode.eventsList7 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
 for (const obj of gdjs.GameCode.GDPlayerObjects1) asyncObjectsList.addObject("Player", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3), (runtimeScene) => (gdjs.GameCode.asyncCallback23890236(runtimeScene, asyncObjectsList)), 23890236, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3), (runtimeScene) => (gdjs.GameCode.asyncCallback25466988(runtimeScene, asyncObjectsList)), 25466988, asyncObjectsList);
 }
 }
 
@@ -597,7 +611,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3), 
 
 };gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.GameCode.GDPlayerObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDLimeBerryObjects1Objects = Hashtable.newFrom({"LimeBerry": gdjs.GameCode.GDLimeBerryObjects1});
-gdjs.GameCode.asyncCallback23893036 = function (runtimeScene, asyncObjectsList) {
+gdjs.GameCode.asyncCallback25468572 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObjects2);
 
@@ -607,7 +621,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObje
 }
 gdjs.GameCode.localVariables.length = 0;
 }
-gdjs.GameCode.idToCallbackMap.set(23893036, gdjs.GameCode.asyncCallback23893036);
+gdjs.GameCode.idToCallbackMap.set(25468572, gdjs.GameCode.asyncCallback25468572);
 gdjs.GameCode.eventsList8 = function(runtimeScene) {
 
 {
@@ -618,7 +632,7 @@ gdjs.GameCode.eventsList8 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
 for (const obj of gdjs.GameCode.GDPlayerObjects1) asyncObjectsList.addObject("Player", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(5), (runtimeScene) => (gdjs.GameCode.asyncCallback23893036(runtimeScene, asyncObjectsList)), 23893036, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(5), (runtimeScene) => (gdjs.GameCode.asyncCallback25468572(runtimeScene, asyncObjectsList)), 25468572, asyncObjectsList);
 }
 }
 
@@ -627,7 +641,7 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(5), 
 
 };gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.GameCode.GDPlayerObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPurpleBerryObjects1Objects = Hashtable.newFrom({"PurpleBerry": gdjs.GameCode.GDPurpleBerryObjects1});
-gdjs.GameCode.asyncCallback23895252 = function (runtimeScene, asyncObjectsList) {
+gdjs.GameCode.asyncCallback25470452 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObjects2);
 
@@ -637,7 +651,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObje
 }
 gdjs.GameCode.localVariables.length = 0;
 }
-gdjs.GameCode.idToCallbackMap.set(23895252, gdjs.GameCode.asyncCallback23895252);
+gdjs.GameCode.idToCallbackMap.set(25470452, gdjs.GameCode.asyncCallback25470452);
 gdjs.GameCode.eventsList9 = function(runtimeScene) {
 
 {
@@ -648,7 +662,30 @@ gdjs.GameCode.eventsList9 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
 for (const obj of gdjs.GameCode.GDPlayerObjects1) asyncObjectsList.addObject("Player", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(4), (runtimeScene) => (gdjs.GameCode.asyncCallback23895252(runtimeScene, asyncObjectsList)), 23895252, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(4), (runtimeScene) => (gdjs.GameCode.asyncCallback25470452(runtimeScene, asyncObjectsList)), 25470452, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.GameCode.asyncCallback25482244 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
+{gdjs.evtTools.sound.playSound(runtimeScene, "African2.mp3", false, 100, 1);
+}
+gdjs.GameCode.localVariables.length = 0;
+}
+gdjs.GameCode.idToCallbackMap.set(25482244, gdjs.GameCode.asyncCallback25482244);
+gdjs.GameCode.eventsList10 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.saveState.restoreGameSaveStateFromStorage(runtimeScene, "game", "default", false), (runtimeScene) => (gdjs.GameCode.asyncCallback25482244(runtimeScene, asyncObjectsList)), 25482244, asyncObjectsList);
 }
 }
 
@@ -658,7 +695,462 @@ runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(4), 
 };gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.GameCode.GDPlayerObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDCrystalBerryObjects1Objects = Hashtable.newFrom({"CrystalBerry": gdjs.GameCode.GDCrystalBerryObjects1});
 gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDexplosionObjects1Objects = Hashtable.newFrom({"explosion": gdjs.GameCode.GDexplosionObjects1});
-gdjs.GameCode.eventsList10 = function(runtimeScene) {
+gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects = Hashtable.newFrom({"Player": gdjs.GameCode.GDPlayerObjects1});
+gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDDualBerryObjects1Objects = Hashtable.newFrom({"DualBerry": gdjs.GameCode.GDDualBerryObjects1});
+gdjs.GameCode.asyncCallback25493444 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
+gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObjects3);
+
+{for(var i = 0, len = gdjs.GameCode.GDPlayerObjects3.length ;i < len;++i) {
+    gdjs.GameCode.GDPlayerObjects3[i].getBehavior("Scale").setScale(1);
+}
+}
+gdjs.GameCode.localVariables.length = 0;
+}
+gdjs.GameCode.idToCallbackMap.set(25493444, gdjs.GameCode.asyncCallback25493444);
+gdjs.GameCode.eventsList11 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
+for (const obj of gdjs.GameCode.GDPlayerObjects2) asyncObjectsList.addObject("Player", obj);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(4), (runtimeScene) => (gdjs.GameCode.asyncCallback25493444(runtimeScene, asyncObjectsList)), 25493444, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.GameCode.asyncCallback25494556 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
+gdjs.copyArray(asyncObjectsList.getObjects("Player"), gdjs.GameCode.GDPlayerObjects2);
+
+{for(var i = 0, len = gdjs.GameCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.GameCode.GDPlayerObjects2[i].getBehavior("Scale").setScale(1);
+}
+}
+gdjs.GameCode.localVariables.length = 0;
+}
+gdjs.GameCode.idToCallbackMap.set(25494556, gdjs.GameCode.asyncCallback25494556);
+gdjs.GameCode.eventsList12 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
+for (const obj of gdjs.GameCode.GDPlayerObjects1) asyncObjectsList.addObject("Player", obj);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(4), (runtimeScene) => (gdjs.GameCode.asyncCallback25494556(runtimeScene, asyncObjectsList)), 25494556, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.GameCode.eventsList13 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() == 1);
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(gdjs.GameCode.GDPlayerObjects1, gdjs.GameCode.GDPlayerObjects2);
+
+{runtimeScene.getScene().getVariables().getFromIndex(0).add(2);
+}
+{for(var i = 0, len = gdjs.GameCode.GDPlayerObjects2.length ;i < len;++i) {
+    gdjs.GameCode.GDPlayerObjects2[i].getBehavior("Scale").setScale(0.5);
+}
+}
+
+{ //Subevents
+gdjs.GameCode.eventsList11(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(5).getAsNumber() == 2);
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.GameCode.GDPlayerObjects1 */
+{runtimeScene.getScene().getVariables().getFromIndex(0).add(2);
+}
+{for(var i = 0, len = gdjs.GameCode.GDPlayerObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDPlayerObjects1[i].getBehavior("Scale").setScale(1.5);
+}
+}
+
+{ //Subevents
+gdjs.GameCode.eventsList12(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.GameCode.asyncCallback25499756 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
+{gdjs.evtTools.camera.hideLayer(runtimeScene, "achievements");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(3).setBoolean(true);
+}
+{gdjs.evtTools.storage.writeNumberInJSONFile("bdu", "ach1", runtimeScene.getGame().getVariables().getFromIndex(3).getAsNumber());
+}
+gdjs.GameCode.localVariables.length = 0;
+}
+gdjs.GameCode.idToCallbackMap.set(25499756, gdjs.GameCode.asyncCallback25499756);
+gdjs.GameCode.eventsList14 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(4), (runtimeScene) => (gdjs.GameCode.asyncCallback25499756(runtimeScene, asyncObjectsList)), 25499756, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.GameCode.eventsList15 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(3).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25499036);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("achtext"), gdjs.GameCode.GDachtextObjects1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "Achievement01.ogg", false, 100, 1);
+}
+{for(var i = 0, len = gdjs.GameCode.GDachtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDachtextObjects1[i].getBehavior("Text").setText("Milestone");
+}
+}
+{gdjs.evtTools.camera.showLayer(runtimeScene, "achievements");
+}
+
+{ //Subevents
+gdjs.GameCode.eventsList14(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.GameCode.asyncCallback25502324 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
+{gdjs.evtTools.camera.hideLayer(runtimeScene, "achievements");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(4).setBoolean(true);
+}
+{gdjs.evtTools.storage.writeNumberInJSONFile("bdu", "ach2", runtimeScene.getGame().getVariables().getFromIndex(4).getAsNumber());
+}
+gdjs.GameCode.localVariables.length = 0;
+}
+gdjs.GameCode.idToCallbackMap.set(25502324, gdjs.GameCode.asyncCallback25502324);
+gdjs.GameCode.eventsList16 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3), (runtimeScene) => (gdjs.GameCode.asyncCallback25502324(runtimeScene, asyncObjectsList)), 25502324, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.GameCode.eventsList17 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(4).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25501580);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("achtext"), gdjs.GameCode.GDachtextObjects1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "Achievement01.ogg", false, 100, 1);
+}
+{for(var i = 0, len = gdjs.GameCode.GDachtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDachtextObjects1[i].getBehavior("Text").setText("wow so much score");
+}
+}
+{gdjs.evtTools.camera.showLayer(runtimeScene, "achievements");
+}
+
+{ //Subevents
+gdjs.GameCode.eventsList16(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.GameCode.asyncCallback25504908 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
+{gdjs.evtTools.camera.hideLayer(runtimeScene, "achievements");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(5).setBoolean(true);
+}
+{gdjs.evtTools.storage.writeNumberInJSONFile("bdu", "ach3", runtimeScene.getGame().getVariables().getFromIndex(5).getAsNumber());
+}
+gdjs.GameCode.localVariables.length = 0;
+}
+gdjs.GameCode.idToCallbackMap.set(25504908, gdjs.GameCode.asyncCallback25504908);
+gdjs.GameCode.eventsList18 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(4), (runtimeScene) => (gdjs.GameCode.asyncCallback25504908(runtimeScene, asyncObjectsList)), 25504908, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.GameCode.eventsList19 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(5).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25504140);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("achtext"), gdjs.GameCode.GDachtextObjects1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "Achievement01.ogg", false, 100, 1);
+}
+{for(var i = 0, len = gdjs.GameCode.GDachtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDachtextObjects1[i].getBehavior("Text").setText("five hundred cigarretes");
+}
+}
+{gdjs.evtTools.camera.showLayer(runtimeScene, "achievements");
+}
+
+{ //Subevents
+gdjs.GameCode.eventsList18(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.GameCode.asyncCallback25508012 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
+{gdjs.evtTools.camera.hideLayer(runtimeScene, "achievements");
+}
+{runtimeScene.getGame().getVariables().getFromIndex(3).setBoolean(true);
+}
+{gdjs.evtTools.storage.writeNumberInJSONFile("bdu", "ach4", runtimeScene.getGame().getVariables().getFromIndex(6).getAsNumber());
+}
+gdjs.GameCode.localVariables.length = 0;
+}
+gdjs.GameCode.idToCallbackMap.set(25508012, gdjs.GameCode.asyncCallback25508012);
+gdjs.GameCode.eventsList20 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(4), (runtimeScene) => (gdjs.GameCode.asyncCallback25508012(runtimeScene, asyncObjectsList)), 25508012, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.GameCode.eventsList21 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = !runtimeScene.getGame().getVariables().getFromIndex(6).getAsBoolean();
+}
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25507244);
+}
+}
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("achtext"), gdjs.GameCode.GDachtextObjects1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "Achievement01.ogg", false, 100, 1);
+}
+{for(var i = 0, len = gdjs.GameCode.GDachtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDachtextObjects1[i].getBehavior("Text").setText("Over 999");
+}
+}
+{gdjs.evtTools.camera.showLayer(runtimeScene, "achievements");
+}
+
+{ //Subevents
+gdjs.GameCode.eventsList20(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};gdjs.GameCode.asyncCallback25510460 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
+gdjs.copyArray(asyncObjectsList.getObjects("loadtext"), gdjs.GameCode.GDloadtextObjects2);
+
+{for(var i = 0, len = gdjs.GameCode.GDloadtextObjects2.length ;i < len;++i) {
+    gdjs.GameCode.GDloadtextObjects2[i].hide();
+}
+}
+gdjs.GameCode.localVariables.length = 0;
+}
+gdjs.GameCode.idToCallbackMap.set(25510460, gdjs.GameCode.asyncCallback25510460);
+gdjs.GameCode.eventsList22 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
+for (const obj of gdjs.GameCode.GDloadtextObjects1) asyncObjectsList.addObject("loadtext", obj);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.GameCode.asyncCallback25510460(runtimeScene, asyncObjectsList)), 25510460, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.GameCode.asyncCallback25512132 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
+gdjs.copyArray(asyncObjectsList.getObjects("savetext"), gdjs.GameCode.GDsavetextObjects2);
+
+{for(var i = 0, len = gdjs.GameCode.GDsavetextObjects2.length ;i < len;++i) {
+    gdjs.GameCode.GDsavetextObjects2[i].hide();
+}
+}
+gdjs.GameCode.localVariables.length = 0;
+}
+gdjs.GameCode.idToCallbackMap.set(25512132, gdjs.GameCode.asyncCallback25512132);
+gdjs.GameCode.eventsList23 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
+for (const obj of gdjs.GameCode.GDsavetextObjects1) asyncObjectsList.addObject("savetext", obj);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.GameCode.asyncCallback25512132(runtimeScene, asyncObjectsList)), 25512132, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.GameCode.asyncCallback25514148 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
+gdjs.copyArray(asyncObjectsList.getObjects("loadtext"), gdjs.GameCode.GDloadtextObjects2);
+
+{for(var i = 0, len = gdjs.GameCode.GDloadtextObjects2.length ;i < len;++i) {
+    gdjs.GameCode.GDloadtextObjects2[i].hide();
+}
+}
+gdjs.GameCode.localVariables.length = 0;
+}
+gdjs.GameCode.idToCallbackMap.set(25514148, gdjs.GameCode.asyncCallback25514148);
+gdjs.GameCode.eventsList24 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
+for (const obj of gdjs.GameCode.GDloadtextObjects1) asyncObjectsList.addObject("loadtext", obj);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.GameCode.asyncCallback25514148(runtimeScene, asyncObjectsList)), 25514148, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.GameCode.asyncCallback25516068 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.GameCode.localVariables);
+gdjs.copyArray(asyncObjectsList.getObjects("savetext"), gdjs.GameCode.GDsavetextObjects2);
+
+{for(var i = 0, len = gdjs.GameCode.GDsavetextObjects2.length ;i < len;++i) {
+    gdjs.GameCode.GDsavetextObjects2[i].hide();
+}
+}
+gdjs.GameCode.localVariables.length = 0;
+}
+gdjs.GameCode.idToCallbackMap.set(25516068, gdjs.GameCode.asyncCallback25516068);
+gdjs.GameCode.eventsList25 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.GameCode.localVariables);
+for (const obj of gdjs.GameCode.GDsavetextObjects1) asyncObjectsList.addObject("savetext", obj);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(1), (runtimeScene) => (gdjs.GameCode.asyncCallback25516068(runtimeScene, asyncObjectsList)), 25516068, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.GameCode.eventsList26 = function(runtimeScene) {
 
 {
 
@@ -680,7 +1172,6 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.GameCode.GDPlayerObjects1
     gdjs.GameCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateControl("Left");
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -706,7 +1197,6 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.GameCode.GDPlayerObjects1
     gdjs.GameCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateControl("Right");
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -721,6 +1211,7 @@ gdjs.copyArray(runtimeScene.getObjects("Berry"), gdjs.GameCode.GDBerryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("CaffeineBerry"), gdjs.GameCode.GDCaffeineBerryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("ChromeBerry"), gdjs.GameCode.GDChromeBerryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("CrystalBerry"), gdjs.GameCode.GDCrystalBerryObjects1);
+gdjs.copyArray(runtimeScene.getObjects("DualBerry"), gdjs.GameCode.GDDualBerryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("GoodBerry"), gdjs.GameCode.GDGoodBerryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("LimeBerry"), gdjs.GameCode.GDLimeBerryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("MinusBerry"), gdjs.GameCode.GDMinusBerryObjects1);
@@ -801,7 +1292,10 @@ gdjs.copyArray(runtimeScene.getObjects("shadowberry"), gdjs.GameCode.GDshadowber
     gdjs.GameCode.GDCrystalBerryObjects1[i].getBehavior("Scale").setScale(0.7);
 }
 }
-elseEventsChainSatisfied = true;
+{for(var i = 0, len = gdjs.GameCode.GDDualBerryObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDDualBerryObjects1[i].getBehavior("Scale").setScale(0.7);
+}
+}
 }
 
 }
@@ -817,7 +1311,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDBerryObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23843516);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25414364);
 }
 }
 if (isConditionTrue_0) {
@@ -830,7 +1324,6 @@ if (isConditionTrue_0) {
 }
 {runtimeScene.getScene().getVariables().getFromIndex(0).add(1);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -844,10 +1337,14 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("FlatDarkJoystick"), gdjs.GameCode.GDFlatDarkJoystickObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Load"), gdjs.GameCode.GDLoadObjects1);
 gdjs.copyArray(runtimeScene.getObjects("NewText2"), gdjs.GameCode.GDNewText2Objects1);
 gdjs.copyArray(runtimeScene.getObjects("NewText3"), gdjs.GameCode.GDNewText3Objects1);
 gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.GameCode.GDPlayerObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Save"), gdjs.GameCode.GDSaveObjects1);
 gdjs.copyArray(runtimeScene.getObjects("combotimw"), gdjs.GameCode.GDcombotimwObjects1);
+gdjs.copyArray(runtimeScene.getObjects("loadtext"), gdjs.GameCode.GDloadtextObjects1);
+gdjs.copyArray(runtimeScene.getObjects("savetext"), gdjs.GameCode.GDsavetextObjects1);
 {for(var i = 0, len = gdjs.GameCode.GDFlatDarkJoystickObjects1.length ;i < len;++i) {
     gdjs.GameCode.GDFlatDarkJoystickObjects1[i].getBehavior("Opacity").setOpacity(130);
 }
@@ -870,7 +1367,32 @@ gdjs.copyArray(runtimeScene.getObjects("combotimw"), gdjs.GameCode.GDcombotimwOb
 }
 {gdjs.evtTools.sound.playMusicOnChannel(runtimeScene, "ssVid.net--caffeine-rush.mp3", 13, true, 0, 1);
 }
-elseEventsChainSatisfied = true;
+{gdjs.evtTools.storage.readNumberFromJSONFile("bdu", "score", runtimeScene, runtimeScene.getGame().getVariables().getFromIndex(2));
+}
+{gdjs.evtTools.storage.readNumberFromJSONFile("bdu", "ach1", runtimeScene, runtimeScene.getGame().getVariables().getFromIndex(3));
+}
+{gdjs.evtTools.storage.readNumberFromJSONFile("bdu", "ach2", runtimeScene, runtimeScene.getGame().getVariables().getFromIndex(4));
+}
+{gdjs.evtTools.storage.readNumberFromJSONFile("bdu", "ach3", runtimeScene, runtimeScene.getGame().getVariables().getFromIndex(5));
+}
+{gdjs.evtTools.storage.readNumberFromJSONFile("bdu", "ach4", runtimeScene, runtimeScene.getGame().getVariables().getFromIndex(6));
+}
+{for(var i = 0, len = gdjs.GameCode.GDloadtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDloadtextObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDsavetextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDsavetextObjects1[i].hide();
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDSaveObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDSaveObjects1[i].getBehavior("Effect").enableEffect("Effect", false);
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDLoadObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDLoadObjects1[i].getBehavior("Effect").enableEffect("Effect", false);
+}
+}
 }
 
 }
@@ -882,11 +1404,15 @@ elseEventsChainSatisfied = true;
 let isConditionTrue_0 = false;
 {
 gdjs.copyArray(runtimeScene.getObjects("NewText"), gdjs.GameCode.GDNewTextObjects1);
+gdjs.copyArray(runtimeScene.getObjects("high_score"), gdjs.GameCode.GDhigh_9595scoreObjects1);
 {for(var i = 0, len = gdjs.GameCode.GDNewTextObjects1.length ;i < len;++i) {
     gdjs.GameCode.GDNewTextObjects1[i].getBehavior("Text").setText("Score: " + runtimeScene.getScene().getVariables().getFromIndex(0).getAsString());
 }
 }
-elseEventsChainSatisfied = true;
+{for(var i = 0, len = gdjs.GameCode.GDhigh_9595scoreObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDhigh_9595scoreObjects1[i].getBehavior("Text").setText("Highscore: " + runtimeScene.getGame().getVariables().getFromIndex(2).getAsString());
+}
+}
 }
 
 }
@@ -902,7 +1428,6 @@ gdjs.copyArray(runtimeScene.getObjects("Speedy"), gdjs.GameCode.GDSpeedyObjects1
     gdjs.GameCode.GDSpeedyObjects1[i].getBehavior("Scale").setScale(0.7);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -926,7 +1451,7 @@ gdjs.copyArray(runtimeScene.getObjects("NewText2"), gdjs.GameCode.GDNewText2Obje
     gdjs.GameCode.GDSpeedyObjects1[i].deleteFromScene(runtimeScene);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(0).add(1);
+{runtimeScene.getScene().getVariables().getFromIndex(0).add(3);
 }
 {for(var i = 0, len = gdjs.GameCode.GDNewText2Objects1.length ;i < len;++i) {
     gdjs.GameCode.GDNewText2Objects1[i].hide(false);
@@ -941,7 +1466,6 @@ gdjs.copyArray(runtimeScene.getObjects("NewText2"), gdjs.GameCode.GDNewText2Obje
 
 { //Subevents
 gdjs.GameCode.eventsList0(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -956,7 +1480,6 @@ isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
 {gdjs.evtTools.camera.hideLayer(runtimeScene, "pausemenu");
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -982,7 +1505,6 @@ if (isConditionTrue_0) {
     gdjs.GameCode.GDPlayerObjects1[i].getBehavior("Flippable").flipX(false);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1008,7 +1530,6 @@ if (isConditionTrue_0) {
     gdjs.GameCode.GDPlayerObjects1[i].getBehavior("Flippable").flipX(true);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1032,7 +1553,6 @@ if (isConditionTrue_0) {
 }
 {runtimeScene.getScene().getVariables().getFromIndex(0).add(gdjs.randomInRange(0, 5));
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1043,7 +1563,7 @@ elseEventsChainSatisfied = true;
 gdjs.copyArray(runtimeScene.getObjects("BerryNormalSpawn"), gdjs.GameCode.GDBerryNormalSpawnObjects1);
 
 const objects = gdjs.GameCode.GDBerryNormalSpawnObjects1;
-gdjs.GameCode.userFunc0x1dcd578(runtimeScene, objects);
+gdjs.GameCode.userFunc0x130bdd0(runtimeScene, objects);
 
 }
 
@@ -1060,7 +1580,6 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.GameCode.GDPlayerObjects1
     gdjs.GameCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateLeftKey();
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1078,7 +1597,6 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.GameCode.GDPlayerObjects1
     gdjs.GameCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateRightKey();
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1096,7 +1614,6 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.GameCode.GDPlayerObjects1
     gdjs.GameCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateUpKey();
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1119,7 +1636,6 @@ gdjs.copyArray(runtimeScene.getObjects("NewSprite"), gdjs.GameCode.GDNewSpriteOb
     gdjs.GameCode.GDNewSpriteObjects1[i].hide(false);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1146,7 +1662,6 @@ gdjs.copyArray(runtimeScene.getObjects("NewSprite"), gdjs.GameCode.GDNewSpriteOb
     gdjs.GameCode.GDNewSpriteObjects1[i].getBehavior("Opacity").setOpacity(67);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1162,7 +1677,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDshadowberryObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23858892);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25432732);
 }
 }
 if (isConditionTrue_0) {
@@ -1176,7 +1691,6 @@ if (isConditionTrue_0) {
 
 { //Subevents
 gdjs.GameCode.eventsList1(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1224,7 +1738,6 @@ if (isConditionTrue_0) {
 
 { //Subevents
 gdjs.GameCode.eventsList2(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1240,7 +1753,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDglitchedberryObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23864252);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25438828);
 }
 }
 if (isConditionTrue_0) {
@@ -1261,7 +1774,6 @@ if (isConditionTrue_0) {
 
 { //Subevents
 gdjs.GameCode.eventsList3(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1270,8 +1782,11 @@ elseEventsChainSatisfied = true;
 {
 
 gdjs.copyArray(runtimeScene.getObjects("Berry"), gdjs.GameCode.GDBerryObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Berry2"), gdjs.GameCode.GDBerry2Objects1);
 gdjs.copyArray(runtimeScene.getObjects("CaffeineBerry"), gdjs.GameCode.GDCaffeineBerryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("ChromeBerry"), gdjs.GameCode.GDChromeBerryObjects1);
+gdjs.copyArray(runtimeScene.getObjects("CrystalBerry"), gdjs.GameCode.GDCrystalBerryObjects1);
+gdjs.copyArray(runtimeScene.getObjects("DualBerry"), gdjs.GameCode.GDDualBerryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("GoodBerry"), gdjs.GameCode.GDGoodBerryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("LimeBerry"), gdjs.GameCode.GDLimeBerryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("MinusBerry"), gdjs.GameCode.GDMinusBerryObjects1);
@@ -1279,7 +1794,6 @@ gdjs.copyArray(runtimeScene.getObjects("PurpleBerry"), gdjs.GameCode.GDPurpleBer
 gdjs.copyArray(runtimeScene.getObjects("RNGBerry"), gdjs.GameCode.GDRNGBerryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("Speedy"), gdjs.GameCode.GDSpeedyObjects1);
 gdjs.copyArray(runtimeScene.getObjects("controller"), gdjs.GameCode.GDcontrollerObjects1);
-gdjs.copyArray(runtimeScene.getObjects("doublejumpberry"), gdjs.GameCode.GDdoublejumpberryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("glitchedberry"), gdjs.GameCode.GDglitchedberryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("nojumpberry"), gdjs.GameCode.GDnojumpberryObjects1);
 gdjs.copyArray(runtimeScene.getObjects("poisonberry"), gdjs.GameCode.GDpoisonberryObjects1);
@@ -1287,16 +1801,19 @@ gdjs.copyArray(runtimeScene.getObjects("shadowberry"), gdjs.GameCode.GDshadowber
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDcontrollerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDRNGBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDglitchedberryObjects1ObjectsGDgdjs_9546GameCode_9546GDSpeedyObjects1ObjectsGDgdjs_9546GameCode_9546GDshadowberryObjects1ObjectsGDgdjs_9546GameCode_9546GDpoisonberryObjects1ObjectsGDgdjs_9546GameCode_9546GDnojumpberryObjects1ObjectsGDgdjs_9546GameCode_9546GDdoublejumpberryObjects1ObjectsGDgdjs_9546GameCode_9546GDMinusBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDCaffeineBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDGoodBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDChromeBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDPurpleBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDLimeBerryObjects1Objects, false, runtimeScene, false);
+isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDcontrollerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDRNGBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDglitchedberryObjects1ObjectsGDgdjs_9546GameCode_9546GDSpeedyObjects1ObjectsGDgdjs_9546GameCode_9546GDshadowberryObjects1ObjectsGDgdjs_9546GameCode_9546GDpoisonberryObjects1ObjectsGDgdjs_9546GameCode_9546GDnojumpberryObjects1ObjectsGDgdjs_9546GameCode_9546GDDualBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDMinusBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDCaffeineBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDGoodBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDChromeBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDPurpleBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDLimeBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDCrystalBerryObjects1ObjectsGDgdjs_9546GameCode_9546GDBerry2Objects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23866396);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25440700);
 }
 }
 if (isConditionTrue_0) {
 /* Reuse gdjs.GameCode.GDBerryObjects1 */
+/* Reuse gdjs.GameCode.GDBerry2Objects1 */
 /* Reuse gdjs.GameCode.GDCaffeineBerryObjects1 */
 /* Reuse gdjs.GameCode.GDChromeBerryObjects1 */
+/* Reuse gdjs.GameCode.GDCrystalBerryObjects1 */
+/* Reuse gdjs.GameCode.GDDualBerryObjects1 */
 /* Reuse gdjs.GameCode.GDGoodBerryObjects1 */
 /* Reuse gdjs.GameCode.GDLimeBerryObjects1 */
 /* Reuse gdjs.GameCode.GDMinusBerryObjects1 */
@@ -1306,7 +1823,6 @@ gdjs.copyArray(runtimeScene.getObjects("NewText3"), gdjs.GameCode.GDNewText3Obje
 /* Reuse gdjs.GameCode.GDSpeedyObjects1 */
 gdjs.copyArray(runtimeScene.getObjects("combotimw"), gdjs.GameCode.GDcombotimwObjects1);
 /* Reuse gdjs.GameCode.GDcontrollerObjects1 */
-/* Reuse gdjs.GameCode.GDdoublejumpberryObjects1 */
 /* Reuse gdjs.GameCode.GDglitchedberryObjects1 */
 /* Reuse gdjs.GameCode.GDnojumpberryObjects1 */
 /* Reuse gdjs.GameCode.GDpoisonberryObjects1 */
@@ -1338,8 +1854,8 @@ for(var i = 0, len = gdjs.GameCode.GDpoisonberryObjects1.length ;i < len;++i) {
 for(var i = 0, len = gdjs.GameCode.GDnojumpberryObjects1.length ;i < len;++i) {
     gdjs.GameCode.GDnojumpberryObjects1[i].deleteFromScene(runtimeScene);
 }
-for(var i = 0, len = gdjs.GameCode.GDdoublejumpberryObjects1.length ;i < len;++i) {
-    gdjs.GameCode.GDdoublejumpberryObjects1[i].deleteFromScene(runtimeScene);
+for(var i = 0, len = gdjs.GameCode.GDDualBerryObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDDualBerryObjects1[i].deleteFromScene(runtimeScene);
 }
 for(var i = 0, len = gdjs.GameCode.GDMinusBerryObjects1.length ;i < len;++i) {
     gdjs.GameCode.GDMinusBerryObjects1[i].deleteFromScene(runtimeScene);
@@ -1359,6 +1875,12 @@ for(var i = 0, len = gdjs.GameCode.GDPurpleBerryObjects1.length ;i < len;++i) {
 for(var i = 0, len = gdjs.GameCode.GDLimeBerryObjects1.length ;i < len;++i) {
     gdjs.GameCode.GDLimeBerryObjects1[i].deleteFromScene(runtimeScene);
 }
+for(var i = 0, len = gdjs.GameCode.GDCrystalBerryObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDCrystalBerryObjects1[i].deleteFromScene(runtimeScene);
+}
+for(var i = 0, len = gdjs.GameCode.GDBerry2Objects1.length ;i < len;++i) {
+    gdjs.GameCode.GDBerry2Objects1[i].deleteFromScene(runtimeScene);
+}
 }
 {gdjs.evtTools.runtimeScene.resetTimer(runtimeScene, "combotime");
 }
@@ -1368,7 +1890,7 @@ for(var i = 0, len = gdjs.GameCode.GDLimeBerryObjects1.length ;i < len;++i) {
     gdjs.GameCode.GDexplosionObjects1[i].getBehavior("Scale").setScale(3);
 }
 }
-{gdjs.evtTools.sound.playSound(runtimeScene, "ssvid.app--deltarune-explosion-greenscreen.mp3", false, 100, 1);
+{gdjs.evtTools.sound.playSound(runtimeScene, "ssvid.app--deltarune-explosion-greenscreen.mp3", false, 80, 1);
 }
 {runtimeScene.getScene().getVariables().getFromIndex(0).add(1);
 }
@@ -1382,7 +1904,6 @@ for(var i = 0, len = gdjs.GameCode.GDLimeBerryObjects1.length ;i < len;++i) {
     gdjs.GameCode.GDcombotimwObjects1[i].hide(false);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1408,7 +1929,6 @@ if (isConditionTrue_0) {
     gdjs.GameCode.GDexplosionObjects1[i].deleteFromScene(runtimeScene);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1424,7 +1944,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDpoisonberryObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23869596);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25443932);
 }
 }
 if (isConditionTrue_0) {
@@ -1449,7 +1969,6 @@ gdjs.copyArray(runtimeScene.getObjects("NewSprite2"), gdjs.GameCode.GDNewSprite2
     gdjs.GameCode.GDPlayerObjects1[i].getBehavior("Effect").enableEffect("Effect", false);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1465,7 +1984,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDnojumpberryObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23871724);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25445940);
 }
 }
 if (isConditionTrue_0) {
@@ -1486,7 +2005,6 @@ if (isConditionTrue_0) {
 
 { //Subevents
 gdjs.GameCode.eventsList4(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1512,7 +2030,6 @@ gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.GameCode.GDPlayerObjects1
     gdjs.GameCode.GDPlayerObjects1[i].getBehavior("PlatformerObject").simulateJumpKey();
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1537,7 +2054,6 @@ gdjs.copyArray(runtimeScene.getObjects("combotimw"), gdjs.GameCode.GDcombotimwOb
     gdjs.GameCode.GDcombotimwObjects1[i].hide();
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1557,22 +2073,7 @@ gdjs.copyArray(runtimeScene.getObjects("BlackDecoratedButton"), gdjs.GameCode.GD
     gdjs.GameCode.GDBlackDecoratedButtonObjects1[i].activateBehavior("ButtonFSM", false);
 }
 }
-elseEventsChainSatisfied = true;
 }
-
-}
-
-
-{
-
-
-
-}
-
-
-{
-
-
 
 }
 
@@ -1587,7 +2088,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDMinusBerryObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23876388);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25451076);
 }
 }
 if (isConditionTrue_0) {
@@ -1598,9 +2099,8 @@ if (isConditionTrue_0) {
     gdjs.GameCode.GDMinusBerryObjects1[i].deleteFromScene(runtimeScene);
 }
 }
-{runtimeScene.getScene().getVariables().getFromIndex(0).add(-(5));
+{runtimeScene.getScene().getVariables().getFromIndex(0).add(-5);
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1616,7 +2116,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDCaffeineBerryObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23877660);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25452348);
 }
 }
 if (isConditionTrue_0) {
@@ -1645,7 +2145,6 @@ if (isConditionTrue_0) {
 
 { //Subevents
 gdjs.GameCode.eventsList5(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1661,7 +2160,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDGoodBerryObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23881196);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25456220);
 }
 }
 if (isConditionTrue_0) {
@@ -1674,15 +2173,7 @@ if (isConditionTrue_0) {
 }
 {runtimeScene.getScene().getVariables().getFromIndex(0).add(10);
 }
-elseEventsChainSatisfied = true;
 }
-
-}
-
-
-{
-
-
 
 }
 
@@ -1699,7 +2190,6 @@ if (isConditionTrue_0) {
 
 { //Subevents
 gdjs.GameCode.eventsList6(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1715,7 +2205,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDChromeBerryObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23890444);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25462092);
 }
 }
 if (isConditionTrue_0) {
@@ -1736,7 +2226,6 @@ if (isConditionTrue_0) {
 
 { //Subevents
 gdjs.GameCode.eventsList7(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1752,7 +2241,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDLimeBerryObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23892340);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25467908);
 }
 }
 if (isConditionTrue_0) {
@@ -1773,7 +2262,6 @@ if (isConditionTrue_0) {
 
 { //Subevents
 gdjs.GameCode.eventsList8(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1789,7 +2277,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPurpleBerryObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23893932);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25469692);
 }
 }
 if (isConditionTrue_0) {
@@ -1810,7 +2298,6 @@ if (isConditionTrue_0) {
 
 { //Subevents
 gdjs.GameCode.eventsList9(runtimeScene);} //End of subevents
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1824,6 +2311,8 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("BlackDecoratedButton"), gdjs.GameCode.GDBlackDecoratedButtonObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Load"), gdjs.GameCode.GDLoadObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Save"), gdjs.GameCode.GDSaveObjects1);
 gdjs.copyArray(runtimeScene.getObjects("reanudar"), gdjs.GameCode.GDreanudarObjects1);
 {for(var i = 0, len = gdjs.GameCode.GDBlackDecoratedButtonObjects1.length ;i < len;++i) {
     gdjs.GameCode.GDBlackDecoratedButtonObjects1[i].Activate(false, null);
@@ -1837,7 +2326,14 @@ gdjs.copyArray(runtimeScene.getObjects("reanudar"), gdjs.GameCode.GDreanudarObje
     gdjs.GameCode.GDreanudarObjects1[i].getBehavior("Effect").enableEffect("Effect", false);
 }
 }
-elseEventsChainSatisfied = true;
+{for(var i = 0, len = gdjs.GameCode.GDSaveObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDSaveObjects1[i].Activate(false, null);
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDLoadObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDLoadObjects1[i].Activate(false, null);
+}
+}
 }
 
 }
@@ -1853,7 +2349,6 @@ gdjs.copyArray(runtimeScene.getObjects("NewText2"), gdjs.GameCode.GDNewText2Obje
     gdjs.GameCode.GDNewText2Objects1[i].getBehavior("Text").setText("Speedy:" + runtimeScene.getScene().getVariables().getFromIndex(1).getAsString());
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -1868,15 +2363,7 @@ isConditionTrue_0 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "F12");
 if (isConditionTrue_0) {
 {gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "Game", false);
 }
-elseEventsChainSatisfied = true;
 }
-
-}
-
-
-{
-
-
 
 }
 
@@ -1921,6 +2408,8 @@ gdjs.copyArray(gdjs.GameCode.GDPause_9595buttonObjects1_1final, gdjs.GameCode.GD
 }
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("BlackDecoratedButton"), gdjs.GameCode.GDBlackDecoratedButtonObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Load"), gdjs.GameCode.GDLoadObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Save"), gdjs.GameCode.GDSaveObjects1);
 {gdjs.evtTools.runtimeScene.setTimeScale(runtimeScene, 0);
 }
 {gdjs.evtTools.camera.showLayer(runtimeScene, "pausemenu");
@@ -1935,7 +2424,14 @@ gdjs.copyArray(runtimeScene.getObjects("BlackDecoratedButton"), gdjs.GameCode.GD
 }
 {gdjs.evtTools.sound.playSound(runtimeScene, "Modern7.mp3", false, 100, 1);
 }
-elseEventsChainSatisfied = true;
+{for(var i = 0, len = gdjs.GameCode.GDSaveObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDSaveObjects1[i].Activate(true, null);
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDLoadObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDLoadObjects1[i].Activate(true, null);
+}
+}
 }
 
 }
@@ -1957,6 +2453,8 @@ for (var i = 0, k = 0, l = gdjs.GameCode.GDreanudarObjects1.length;i<l;++i) {
 gdjs.GameCode.GDreanudarObjects1.length = k;
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("BlackDecoratedButton"), gdjs.GameCode.GDBlackDecoratedButtonObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Load"), gdjs.GameCode.GDLoadObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Save"), gdjs.GameCode.GDSaveObjects1);
 {gdjs.evtTools.runtimeScene.setTimeScale(runtimeScene, 1);
 }
 {gdjs.evtTools.camera.hideLayer(runtimeScene, "pausemenu");
@@ -1971,7 +2469,14 @@ gdjs.copyArray(runtimeScene.getObjects("BlackDecoratedButton"), gdjs.GameCode.GD
 }
 {gdjs.evtTools.sound.playSound(runtimeScene, "African2.mp3", false, 100, 1);
 }
-elseEventsChainSatisfied = true;
+{for(var i = 0, len = gdjs.GameCode.GDSaveObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDSaveObjects1[i].Activate(false, null);
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDLoadObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDLoadObjects1[i].Activate(false, null);
+}
+}
 }
 
 }
@@ -1998,7 +2503,53 @@ if (isConditionTrue_0) {
 }
 {gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, "sg", false);
 }
-elseEventsChainSatisfied = true;
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Save"), gdjs.GameCode.GDSaveObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.GameCode.GDSaveObjects1.length;i<l;++i) {
+    if ( gdjs.GameCode.GDSaveObjects1[i].IsClicked(null) ) {
+        isConditionTrue_0 = true;
+        gdjs.GameCode.GDSaveObjects1[k] = gdjs.GameCode.GDSaveObjects1[i];
+        ++k;
+    }
+}
+gdjs.GameCode.GDSaveObjects1.length = k;
+if (isConditionTrue_0) {
+{gdjs.saveState.createGameSaveStateInStorage(runtimeScene, "game", "default");
+}
+{gdjs.evtTools.sound.playSound(runtimeScene, "African2.mp3", false, 100, 1);
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Load"), gdjs.GameCode.GDLoadObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.GameCode.GDLoadObjects1.length;i<l;++i) {
+    if ( gdjs.GameCode.GDLoadObjects1[i].IsClicked(null) ) {
+        isConditionTrue_0 = true;
+        gdjs.GameCode.GDLoadObjects1[k] = gdjs.GameCode.GDLoadObjects1[i];
+        ++k;
+    }
+}
+gdjs.GameCode.GDLoadObjects1.length = k;
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.GameCode.eventsList10(runtimeScene);} //End of subevents
 }
 
 }
@@ -2020,7 +2571,7 @@ for (var i = 0, k = 0, l = gdjs.GameCode.GDreanudarObjects1.length;i<l;++i) {
 gdjs.GameCode.GDreanudarObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23903972);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25482844);
 }
 }
 if (isConditionTrue_0) {
@@ -2031,7 +2582,120 @@ if (isConditionTrue_0) {
     gdjs.GameCode.GDreanudarObjects1[i].getBehavior("Effect").enableEffect("Effect", true);
 }
 }
-elseEventsChainSatisfied = true;
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Save"), gdjs.GameCode.GDSaveObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.GameCode.GDSaveObjects1.length;i<l;++i) {
+    if ( gdjs.GameCode.GDSaveObjects1[i].IsFocused(null) ) {
+        isConditionTrue_0 = true;
+        gdjs.GameCode.GDSaveObjects1[k] = gdjs.GameCode.GDSaveObjects1[i];
+        ++k;
+    }
+}
+gdjs.GameCode.GDSaveObjects1.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25483964);
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.GameCode.GDSaveObjects1 */
+{gdjs.evtTools.sound.playSound(runtimeScene, "Abstract1.mp3", false, 100, 1);
+}
+{for(var i = 0, len = gdjs.GameCode.GDSaveObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDSaveObjects1[i].getBehavior("Effect").enableEffect("Effect", true);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Load"), gdjs.GameCode.GDLoadObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.GameCode.GDLoadObjects1.length;i<l;++i) {
+    if ( gdjs.GameCode.GDLoadObjects1[i].IsFocused(null) ) {
+        isConditionTrue_0 = true;
+        gdjs.GameCode.GDLoadObjects1[k] = gdjs.GameCode.GDLoadObjects1[i];
+        ++k;
+    }
+}
+gdjs.GameCode.GDLoadObjects1.length = k;
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25485372);
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.GameCode.GDLoadObjects1 */
+{gdjs.evtTools.sound.playSound(runtimeScene, "Abstract1.mp3", false, 100, 1);
+}
+{for(var i = 0, len = gdjs.GameCode.GDLoadObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDLoadObjects1[i].getBehavior("Effect").enableEffect("Effect", true);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Save"), gdjs.GameCode.GDSaveObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.GameCode.GDSaveObjects1.length;i<l;++i) {
+    if ( !(gdjs.GameCode.GDSaveObjects1[i].IsFocused(null)) ) {
+        isConditionTrue_0 = true;
+        gdjs.GameCode.GDSaveObjects1[k] = gdjs.GameCode.GDSaveObjects1[i];
+        ++k;
+    }
+}
+gdjs.GameCode.GDSaveObjects1.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.GameCode.GDSaveObjects1 */
+{for(var i = 0, len = gdjs.GameCode.GDSaveObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDSaveObjects1[i].getBehavior("Effect").enableEffect("Effect", false);
+}
+}
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("Load"), gdjs.GameCode.GDLoadObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+for (var i = 0, k = 0, l = gdjs.GameCode.GDLoadObjects1.length;i<l;++i) {
+    if ( !(gdjs.GameCode.GDLoadObjects1[i].IsFocused(null)) ) {
+        isConditionTrue_0 = true;
+        gdjs.GameCode.GDLoadObjects1[k] = gdjs.GameCode.GDLoadObjects1[i];
+        ++k;
+    }
+}
+gdjs.GameCode.GDLoadObjects1.length = k;
+if (isConditionTrue_0) {
+/* Reuse gdjs.GameCode.GDLoadObjects1 */
+{for(var i = 0, len = gdjs.GameCode.GDLoadObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDLoadObjects1[i].getBehavior("Effect").enableEffect("Effect", false);
+}
+}
 }
 
 }
@@ -2053,7 +2717,7 @@ for (var i = 0, k = 0, l = gdjs.GameCode.GDBlackDecoratedButtonObjects1.length;i
 gdjs.GameCode.GDBlackDecoratedButtonObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23904868);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25487876);
 }
 }
 if (isConditionTrue_0) {
@@ -2064,7 +2728,6 @@ if (isConditionTrue_0) {
     gdjs.GameCode.GDBlackDecoratedButtonObjects1[i].getBehavior("Effect").enableEffect("Effect", true);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -2090,7 +2753,6 @@ if (isConditionTrue_0) {
     gdjs.GameCode.GDreanudarObjects1[i].getBehavior("Effect").enableEffect("Effect", false);
 }
 }
-elseEventsChainSatisfied = true;
 }
 
 }
@@ -2106,7 +2768,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDCrystalBerryObjects1Objects, false, runtimeScene, false);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23905972);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25489684);
 }
 }
 if (isConditionTrue_0) {
@@ -2127,7 +2789,37 @@ gdjs.GameCode.GDexplosionObjects1.length = 0;
     gdjs.GameCode.GDCrystalBerryObjects1[i].deleteFromScene(runtimeScene);
 }
 }
-elseEventsChainSatisfied = true;
+}
+
+}
+
+
+{
+
+gdjs.copyArray(runtimeScene.getObjects("DualBerry"), gdjs.GameCode.GDDualBerryObjects1);
+gdjs.copyArray(runtimeScene.getObjects("Player"), gdjs.GameCode.GDPlayerObjects1);
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.object.hitBoxesCollisionTest(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDPlayerObjects1Objects, gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDDualBerryObjects1Objects, false, runtimeScene, false);
+if (isConditionTrue_0) {
+isConditionTrue_0 = false;
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(25491780);
+}
+}
+if (isConditionTrue_0) {
+/* Reuse gdjs.GameCode.GDDualBerryObjects1 */
+{gdjs.evtTools.sound.playSound(runtimeScene, "Eat.mp3", false, 100, 1);
+}
+{runtimeScene.getScene().getVariables().getFromIndex(5).setNumber(gdjs.randomInRange(1, 2));
+}
+{for(var i = 0, len = gdjs.GameCode.GDDualBerryObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDDualBerryObjects1[i].deleteFromScene(runtimeScene);
+}
+}
+
+{ //Subevents
+gdjs.GameCode.eventsList13(runtimeScene);} //End of subevents
 }
 
 }
@@ -2153,7 +2845,257 @@ if (isConditionTrue_0) {
     gdjs.GameCode.GDBlackDecoratedButtonObjects1[i].getBehavior("Effect").enableEffect("Effect", false);
 }
 }
-elseEventsChainSatisfied = true;
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() > runtimeScene.getGame().getVariables().getFromIndex(2).getAsNumber());
+}
+if (isConditionTrue_0) {
+{runtimeScene.getGame().getVariables().getFromIndex(2).setNumber(runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber());
+}
+{gdjs.evtTools.storage.writeNumberInJSONFile("bdu", "score", runtimeScene.getGame().getVariables().getFromIndex(2).getAsNumber());
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+{gdjs.evtTools.camera.hideLayer(runtimeScene, "achievements");
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() >= 100);
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.GameCode.eventsList15(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() >= 250);
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.GameCode.eventsList17(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() >= 500);
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.GameCode.eventsList19(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (runtimeScene.getScene().getVariables().getFromIndex(0).getAsNumber() >= 1000);
+}
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.GameCode.eventsList21(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.saveState.hasLoadJustSucceeded(runtimeScene);
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("loadtext"), gdjs.GameCode.GDloadtextObjects1);
+{for(var i = 0, len = gdjs.GameCode.GDloadtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDloadtextObjects1[i].getBehavior("Opacity").setOpacity(255);
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDloadtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDloadtextObjects1[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDloadtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDloadtextObjects1[i].getBehavior("Tween").removeTween("load");
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDloadtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDloadtextObjects1[i].getBehavior("Tween").addObjectOpacityTween3("Opacity", "load", 0, runtimeScene.getGame().getNamedEasingsManager().resolve("linear", ""), 1, false);
+}
+}
+
+{ //Subevents
+gdjs.GameCode.eventsList22(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.saveState.hasSaveJustSucceeded(runtimeScene);
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("savetext"), gdjs.GameCode.GDsavetextObjects1);
+{for(var i = 0, len = gdjs.GameCode.GDsavetextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDsavetextObjects1[i].getBehavior("Opacity").setOpacity(255);
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDsavetextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDsavetextObjects1[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDsavetextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDsavetextObjects1[i].getBehavior("Tween").removeTween("save");
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDsavetextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDsavetextObjects1[i].getBehavior("Tween").addObjectOpacityTween3("Opacity", "save", 0, runtimeScene.getGame().getNamedEasingsManager().resolve("linear", ""), 1, false);
+}
+}
+
+{ //Subevents
+gdjs.GameCode.eventsList23(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.saveState.hasLoadJustFailed(runtimeScene);
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("loadtext"), gdjs.GameCode.GDloadtextObjects1);
+{for(var i = 0, len = gdjs.GameCode.GDloadtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDloadtextObjects1[i].getBehavior("Text").setText("Load failed successfully!");
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDloadtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDloadtextObjects1[i].getBehavior("Opacity").setOpacity(255);
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDloadtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDloadtextObjects1[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDloadtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDloadtextObjects1[i].getBehavior("Tween").removeTween("load2");
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDloadtextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDloadtextObjects1[i].getBehavior("Tween").addObjectOpacityTween3("Opacity", "load2", 0, runtimeScene.getGame().getNamedEasingsManager().resolve("linear", ""), 1, false);
+}
+}
+
+{ //Subevents
+gdjs.GameCode.eventsList24(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.saveState.hasSaveJustFailed(runtimeScene);
+if (isConditionTrue_0) {
+gdjs.copyArray(runtimeScene.getObjects("savetext"), gdjs.GameCode.GDsavetextObjects1);
+{for(var i = 0, len = gdjs.GameCode.GDsavetextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDsavetextObjects1[i].getBehavior("Text").setText("Save failed successfully!");
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDsavetextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDsavetextObjects1[i].getBehavior("Opacity").setOpacity(255);
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDsavetextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDsavetextObjects1[i].hide(false);
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDsavetextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDsavetextObjects1[i].getBehavior("Tween").removeTween("save2");
+}
+}
+{for(var i = 0, len = gdjs.GameCode.GDsavetextObjects1.length ;i < len;++i) {
+    gdjs.GameCode.GDsavetextObjects1[i].getBehavior("Tween").addObjectOpacityTween3("Opacity", "save2", 0, runtimeScene.getGame().getNamedEasingsManager().resolve("linear", ""), 1, false);
+}
+}
+
+{ //Subevents
+gdjs.GameCode.eventsList25(runtimeScene);} //End of subevents
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
 }
 
 }
@@ -2227,9 +3169,9 @@ gdjs.GameCode.GDpoisonberryObjects3.length = 0;
 gdjs.GameCode.GDNewSprite2Objects1.length = 0;
 gdjs.GameCode.GDNewSprite2Objects2.length = 0;
 gdjs.GameCode.GDNewSprite2Objects3.length = 0;
-gdjs.GameCode.GDdoublejumpberryObjects1.length = 0;
-gdjs.GameCode.GDdoublejumpberryObjects2.length = 0;
-gdjs.GameCode.GDdoublejumpberryObjects3.length = 0;
+gdjs.GameCode.GDDualBerryObjects1.length = 0;
+gdjs.GameCode.GDDualBerryObjects2.length = 0;
+gdjs.GameCode.GDDualBerryObjects3.length = 0;
 gdjs.GameCode.GDnojumpberryObjects1.length = 0;
 gdjs.GameCode.GDnojumpberryObjects2.length = 0;
 gdjs.GameCode.GDnojumpberryObjects3.length = 0;
@@ -2284,8 +3226,35 @@ gdjs.GameCode.GDbjhgObjects3.length = 0;
 gdjs.GameCode.GDCrystalBerryObjects1.length = 0;
 gdjs.GameCode.GDCrystalBerryObjects2.length = 0;
 gdjs.GameCode.GDCrystalBerryObjects3.length = 0;
+gdjs.GameCode.GDhigh_9595scoreObjects1.length = 0;
+gdjs.GameCode.GDhigh_9595scoreObjects2.length = 0;
+gdjs.GameCode.GDhigh_9595scoreObjects3.length = 0;
+gdjs.GameCode.GDAchievementObjects1.length = 0;
+gdjs.GameCode.GDAchievementObjects2.length = 0;
+gdjs.GameCode.GDAchievementObjects3.length = 0;
+gdjs.GameCode.GDNewText4Objects1.length = 0;
+gdjs.GameCode.GDNewText4Objects2.length = 0;
+gdjs.GameCode.GDNewText4Objects3.length = 0;
+gdjs.GameCode.GDachtextObjects1.length = 0;
+gdjs.GameCode.GDachtextObjects2.length = 0;
+gdjs.GameCode.GDachtextObjects3.length = 0;
+gdjs.GameCode.GDBerry2Objects1.length = 0;
+gdjs.GameCode.GDBerry2Objects2.length = 0;
+gdjs.GameCode.GDBerry2Objects3.length = 0;
+gdjs.GameCode.GDSaveObjects1.length = 0;
+gdjs.GameCode.GDSaveObjects2.length = 0;
+gdjs.GameCode.GDSaveObjects3.length = 0;
+gdjs.GameCode.GDLoadObjects1.length = 0;
+gdjs.GameCode.GDLoadObjects2.length = 0;
+gdjs.GameCode.GDLoadObjects3.length = 0;
+gdjs.GameCode.GDloadtextObjects1.length = 0;
+gdjs.GameCode.GDloadtextObjects2.length = 0;
+gdjs.GameCode.GDloadtextObjects3.length = 0;
+gdjs.GameCode.GDsavetextObjects1.length = 0;
+gdjs.GameCode.GDsavetextObjects2.length = 0;
+gdjs.GameCode.GDsavetextObjects3.length = 0;
 
-gdjs.GameCode.eventsList10(runtimeScene);
+gdjs.GameCode.eventsList26(runtimeScene);
 gdjs.GameCode.GDNewTiledSpriteObjects1.length = 0;
 gdjs.GameCode.GDNewTiledSpriteObjects2.length = 0;
 gdjs.GameCode.GDNewTiledSpriteObjects3.length = 0;
@@ -2349,9 +3318,9 @@ gdjs.GameCode.GDpoisonberryObjects3.length = 0;
 gdjs.GameCode.GDNewSprite2Objects1.length = 0;
 gdjs.GameCode.GDNewSprite2Objects2.length = 0;
 gdjs.GameCode.GDNewSprite2Objects3.length = 0;
-gdjs.GameCode.GDdoublejumpberryObjects1.length = 0;
-gdjs.GameCode.GDdoublejumpberryObjects2.length = 0;
-gdjs.GameCode.GDdoublejumpberryObjects3.length = 0;
+gdjs.GameCode.GDDualBerryObjects1.length = 0;
+gdjs.GameCode.GDDualBerryObjects2.length = 0;
+gdjs.GameCode.GDDualBerryObjects3.length = 0;
 gdjs.GameCode.GDnojumpberryObjects1.length = 0;
 gdjs.GameCode.GDnojumpberryObjects2.length = 0;
 gdjs.GameCode.GDnojumpberryObjects3.length = 0;
@@ -2406,6 +3375,33 @@ gdjs.GameCode.GDbjhgObjects3.length = 0;
 gdjs.GameCode.GDCrystalBerryObjects1.length = 0;
 gdjs.GameCode.GDCrystalBerryObjects2.length = 0;
 gdjs.GameCode.GDCrystalBerryObjects3.length = 0;
+gdjs.GameCode.GDhigh_9595scoreObjects1.length = 0;
+gdjs.GameCode.GDhigh_9595scoreObjects2.length = 0;
+gdjs.GameCode.GDhigh_9595scoreObjects3.length = 0;
+gdjs.GameCode.GDAchievementObjects1.length = 0;
+gdjs.GameCode.GDAchievementObjects2.length = 0;
+gdjs.GameCode.GDAchievementObjects3.length = 0;
+gdjs.GameCode.GDNewText4Objects1.length = 0;
+gdjs.GameCode.GDNewText4Objects2.length = 0;
+gdjs.GameCode.GDNewText4Objects3.length = 0;
+gdjs.GameCode.GDachtextObjects1.length = 0;
+gdjs.GameCode.GDachtextObjects2.length = 0;
+gdjs.GameCode.GDachtextObjects3.length = 0;
+gdjs.GameCode.GDBerry2Objects1.length = 0;
+gdjs.GameCode.GDBerry2Objects2.length = 0;
+gdjs.GameCode.GDBerry2Objects3.length = 0;
+gdjs.GameCode.GDSaveObjects1.length = 0;
+gdjs.GameCode.GDSaveObjects2.length = 0;
+gdjs.GameCode.GDSaveObjects3.length = 0;
+gdjs.GameCode.GDLoadObjects1.length = 0;
+gdjs.GameCode.GDLoadObjects2.length = 0;
+gdjs.GameCode.GDLoadObjects3.length = 0;
+gdjs.GameCode.GDloadtextObjects1.length = 0;
+gdjs.GameCode.GDloadtextObjects2.length = 0;
+gdjs.GameCode.GDloadtextObjects3.length = 0;
+gdjs.GameCode.GDsavetextObjects1.length = 0;
+gdjs.GameCode.GDsavetextObjects2.length = 0;
+gdjs.GameCode.GDsavetextObjects3.length = 0;
 
 
 return;
